@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:56:26.537363+00:00",
+  "generated_at": "2026-12-07T04:06:31.737055+00:00",
   "region": "RU",
   "items": {
     "y3nmw": {
@@ -8,258 +8,258 @@
       "category": "other",
       "rank": "RANK_MASTER",
       "icon_path": "/icons/other/y3nmw.png",
-      "total_active_lots": 881,
+      "total_active_lots": 737,
       "segments": {
         "default": {
           "label": "Стандарт",
-          "median": 43000.0,
-          "p25": 41999.0,
-          "p75": 43500.0,
-          "iqr": 1501.0,
-          "units_per_day": 303.0,
+          "median": 44500.0,
+          "p25": 42139.0,
+          "p75": 45666.0,
+          "iqr": 3527.0,
+          "units_per_day": 228.0,
           "trend": "flat",
-          "volatility": 2.3,
+          "volatility": 2.9,
           "sample_size": 200,
-          "min_buyout": 44317.0,
-          "buy_max_unit": 36272.0
+          "min_buyout": 44500.0,
+          "buy_max_unit": 36393.0
         }
       },
       "active_lots": [
         {
-          "buyout_price": 44317,
-          "unit_buyout": 44317.0,
+          "buyout_price": 44500,
+          "unit_buyout": 44500.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45100,
-          "unit_buyout": 45100.0,
+          "buyout_price": 44500,
+          "unit_buyout": 44500.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 44500,
+          "unit_buyout": 44500.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 44500,
+          "unit_buyout": 44500.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 44500,
+          "unit_buyout": 44500.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 44500,
+          "unit_buyout": 44500.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 44500,
+          "unit_buyout": 44500.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 44500,
+          "unit_buyout": 44500.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 45000,
+          "unit_buyout": 45000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 45000,
+          "unit_buyout": 45000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 45000,
+          "unit_buyout": 45000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 46777,
+          "unit_buyout": 46777.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 46777,
+          "unit_buyout": 46777.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 46777,
+          "unit_buyout": 46777.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 46777,
+          "unit_buyout": 46777.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 46777,
+          "unit_buyout": 46777.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 46777,
+          "unit_buyout": 46777.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 46777,
+          "unit_buyout": 46777.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 46777,
+          "unit_buyout": 46777.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 46777,
+          "unit_buyout": 46777.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 46999,
+          "unit_buyout": 46999.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 47000,
+          "unit_buyout": 47000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 47000,
+          "unit_buyout": 47000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 47000,
+          "unit_buyout": 47000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 47000,
+          "unit_buyout": 47000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 47000,
+          "unit_buyout": 47000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 47000,
+          "unit_buyout": 47000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 47000,
+          "unit_buyout": 47000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 47000,
+          "unit_buyout": 47000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 45800,
-          "unit_buyout": 45800.0,
+          "buyout_price": 47000,
+          "unit_buyout": 47000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
@@ -268,353 +268,353 @@
       ],
       "recent_sales": [
         {
-          "price": 45000,
-          "unit_price": 45000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:54",
-          "segment_key": "default"
-        },
-        {
-          "price": 44317,
-          "unit_price": 44317.0,
-          "amount": 1,
-          "sold_at": "06.12 22:54",
-          "segment_key": "default"
-        },
-        {
-          "price": 44220,
-          "unit_price": 44220.0,
-          "amount": 1,
-          "sold_at": "06.12 22:54",
-          "segment_key": "default"
-        },
-        {
-          "price": 44220,
-          "unit_price": 44220.0,
-          "amount": 1,
-          "sold_at": "06.12 22:54",
-          "segment_key": "default"
-        },
-        {
-          "price": 43995,
-          "unit_price": 43995.0,
-          "amount": 1,
-          "sold_at": "06.12 22:54",
-          "segment_key": "default"
-        },
-        {
-          "price": 490000,
-          "unit_price": 49000.0,
-          "amount": 10,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 291111,
-          "unit_price": 41587.0,
-          "amount": 7,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "default"
-        },
-        {
-          "price": 43333,
-          "unit_price": 43333.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "default"
-        },
-        {
-          "price": 43333,
-          "unit_price": 43333.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "default"
-        },
-        {
-          "price": 42500,
-          "unit_price": 42500.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "default"
-        },
-        {
-          "price": 43333,
-          "unit_price": 43333.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "default"
-        },
-        {
-          "price": 42000,
-          "unit_price": 42000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "default"
-        },
-        {
-          "price": 120000,
-          "unit_price": 40000.0,
+          "price": 115000,
+          "unit_price": 38333.0,
           "amount": 3,
-          "sold_at": "06.12 22:51",
+          "sold_at": "07.12 04:03",
+          "segment_key": "default"
+        },
+        {
+          "price": 41150,
+          "unit_price": 41150.0,
+          "amount": 1,
+          "sold_at": "07.12 04:00",
+          "segment_key": "default"
+        },
+        {
+          "price": 41150,
+          "unit_price": 41150.0,
+          "amount": 1,
+          "sold_at": "07.12 04:00",
+          "segment_key": "default"
+        },
+        {
+          "price": 41150,
+          "unit_price": 41150.0,
+          "amount": 1,
+          "sold_at": "07.12 04:00",
+          "segment_key": "default"
+        },
+        {
+          "price": 41999,
+          "unit_price": 41999.0,
+          "amount": 1,
+          "sold_at": "07.12 04:00",
+          "segment_key": "default"
+        },
+        {
+          "price": 41998,
+          "unit_price": 41998.0,
+          "amount": 1,
+          "sold_at": "07.12 03:59",
+          "segment_key": "default"
+        },
+        {
+          "price": 41998,
+          "unit_price": 41998.0,
+          "amount": 1,
+          "sold_at": "07.12 03:59",
+          "segment_key": "default"
+        },
+        {
+          "price": 41998,
+          "unit_price": 41998.0,
+          "amount": 1,
+          "sold_at": "07.12 03:59",
           "segment_key": "default"
         },
         {
           "price": 40000,
           "unit_price": 40000.0,
           "amount": 1,
-          "sold_at": "06.12 22:51",
+          "sold_at": "07.12 03:56",
           "segment_key": "default"
         },
         {
-          "price": 43333,
-          "unit_price": 43333.0,
+          "price": 40000,
+          "unit_price": 40000.0,
           "amount": 1,
-          "sold_at": "06.12 22:50",
+          "sold_at": "07.12 03:55",
           "segment_key": "default"
         },
         {
-          "price": 43333,
-          "unit_price": 43333.0,
+          "price": 40000,
+          "unit_price": 40000.0,
           "amount": 1,
-          "sold_at": "06.12 22:50",
+          "sold_at": "07.12 03:54",
           "segment_key": "default"
         },
         {
-          "price": 43333,
-          "unit_price": 43333.0,
+          "price": 40000,
+          "unit_price": 40000.0,
           "amount": 1,
-          "sold_at": "06.12 22:50",
+          "sold_at": "07.12 03:54",
           "segment_key": "default"
         },
         {
-          "price": 497999,
-          "unit_price": 49800.0,
-          "amount": 10,
-          "sold_at": "06.12 22:49",
-          "segment_key": "default"
-        },
-        {
-          "price": 497999,
-          "unit_price": 49800.0,
-          "amount": 10,
-          "sold_at": "06.12 22:49",
-          "segment_key": "default"
-        },
-        {
-          "price": 497995,
-          "unit_price": 49800.0,
-          "amount": 10,
-          "sold_at": "06.12 22:49",
-          "segment_key": "default"
-        },
-        {
-          "price": 497999,
-          "unit_price": 49800.0,
-          "amount": 10,
-          "sold_at": "06.12 22:48",
-          "segment_key": "default"
-        },
-        {
-          "price": 497999,
-          "unit_price": 49800.0,
-          "amount": 10,
-          "sold_at": "06.12 22:48",
-          "segment_key": "default"
-        },
-        {
-          "price": 42999,
-          "unit_price": 42999.0,
+          "price": 40000,
+          "unit_price": 40000.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:54",
           "segment_key": "default"
         },
         {
-          "price": 497100,
-          "unit_price": 49710.0,
-          "amount": 10,
-          "sold_at": "06.12 22:48",
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:54",
           "segment_key": "default"
         },
         {
-          "price": 497100,
-          "unit_price": 49710.0,
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:53",
+          "segment_key": "default"
+        },
+        {
+          "price": 497000,
+          "unit_price": 49700.0,
           "amount": 10,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:48",
+          "segment_key": "default"
+        },
+        {
+          "price": 497000,
+          "unit_price": 49700.0,
+          "amount": 10,
+          "sold_at": "07.12 03:48",
+          "segment_key": "default"
+        },
+        {
+          "price": 230000,
+          "unit_price": 46000.0,
+          "amount": 5,
+          "sold_at": "07.12 03:47",
+          "segment_key": "default"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:46",
+          "segment_key": "default"
+        },
+        {
+          "price": 497000,
+          "unit_price": 49700.0,
+          "amount": 10,
+          "sold_at": "07.12 03:46",
           "segment_key": "default"
         },
         {
           "price": 489999,
           "unit_price": 49000.0,
           "amount": 10,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:46",
           "segment_key": "default"
         },
         {
-          "price": 289999,
-          "unit_price": 48333.0,
-          "amount": 6,
-          "sold_at": "06.12 22:48",
-          "segment_key": "default"
-        },
-        {
-          "price": 285000,
-          "unit_price": 47500.0,
-          "amount": 6,
-          "sold_at": "06.12 22:48",
-          "segment_key": "default"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
+          "price": 46777,
+          "unit_price": 46777.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:45",
           "segment_key": "default"
         },
         {
-          "price": 44317,
-          "unit_price": 44317.0,
+          "price": 46500,
+          "unit_price": 46500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:44",
           "segment_key": "default"
         },
         {
-          "price": 44317,
-          "unit_price": 44317.0,
+          "price": 46500,
+          "unit_price": 46500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
-          "segment_key": "default"
-        },
-        {
-          "price": 45000,
-          "unit_price": 45000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:44",
           "segment_key": "default"
         },
         {
           "price": 44500,
           "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:44",
           "segment_key": "default"
         },
         {
-          "price": 44317,
-          "unit_price": 44317.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:44",
           "segment_key": "default"
         },
         {
-          "price": 44317,
-          "unit_price": 44317.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:44",
           "segment_key": "default"
         },
         {
-          "price": 44317,
-          "unit_price": 44317.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:44",
           "segment_key": "default"
         },
         {
-          "price": 40000,
-          "unit_price": 40000.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:44",
           "segment_key": "default"
         },
         {
-          "price": 41200,
-          "unit_price": 41200.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:44",
           "segment_key": "default"
         },
         {
-          "price": 41200,
-          "unit_price": 41200.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:44",
           "segment_key": "default"
         },
         {
-          "price": 44000,
-          "unit_price": 44000.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:44",
           "segment_key": "default"
         },
         {
-          "price": 44317,
-          "unit_price": 44317.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:44",
           "segment_key": "default"
         },
         {
-          "price": 44317,
-          "unit_price": 44317.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:44",
           "segment_key": "default"
         },
         {
-          "price": 44317,
-          "unit_price": 44317.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:44",
           "segment_key": "default"
         },
         {
-          "price": 44317,
-          "unit_price": 44317.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:44",
           "segment_key": "default"
         },
         {
-          "price": 44317,
-          "unit_price": 44317.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:42",
           "segment_key": "default"
         },
         {
-          "price": 44317,
-          "unit_price": 44317.0,
+          "price": 45000,
+          "unit_price": 45000.0,
           "amount": 1,
-          "sold_at": "06.12 22:47",
+          "sold_at": "07.12 03:42",
           "segment_key": "default"
         },
         {
-          "price": 41200,
-          "unit_price": 41200.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:47",
+          "sold_at": "07.12 03:42",
           "segment_key": "default"
         },
         {
-          "price": 44317,
-          "unit_price": 44317.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:47",
+          "sold_at": "07.12 03:42",
           "segment_key": "default"
         },
         {
-          "price": 44317,
-          "unit_price": 44317.0,
+          "price": 44500,
+          "unit_price": 44500.0,
           "amount": 1,
-          "sold_at": "06.12 22:47",
+          "sold_at": "07.12 03:42",
+          "segment_key": "default"
+        },
+        {
+          "price": 44500,
+          "unit_price": 44500.0,
+          "amount": 1,
+          "sold_at": "07.12 03:42",
+          "segment_key": "default"
+        },
+        {
+          "price": 44500,
+          "unit_price": 44500.0,
+          "amount": 1,
+          "sold_at": "07.12 03:42",
+          "segment_key": "default"
+        },
+        {
+          "price": 46500,
+          "unit_price": 46500.0,
+          "amount": 1,
+          "sold_at": "07.12 03:42",
+          "segment_key": "default"
+        },
+        {
+          "price": 46500,
+          "unit_price": 46500.0,
+          "amount": 1,
+          "sold_at": "07.12 03:42",
+          "segment_key": "default"
+        },
+        {
+          "price": 46500,
+          "unit_price": 46500.0,
+          "amount": 1,
+          "sold_at": "07.12 03:41",
+          "segment_key": "default"
+        },
+        {
+          "price": 45000,
+          "unit_price": 45000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:41",
+          "segment_key": "default"
+        },
+        {
+          "price": 44500,
+          "unit_price": 44500.0,
+          "amount": 1,
+          "sold_at": "07.12 03:41",
+          "segment_key": "default"
+        },
+        {
+          "price": 44999,
+          "unit_price": 44999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:41",
+          "segment_key": "default"
+        },
+        {
+          "price": 44999,
+          "unit_price": 44999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:41",
           "segment_key": "default"
         }
       ]
@@ -625,258 +625,258 @@
       "category": "other",
       "rank": "RANK_MASTER",
       "icon_path": "/icons/other/4q7pl.png",
-      "total_active_lots": 683,
+      "total_active_lots": 627,
       "segments": {
         "default": {
           "label": "Стандарт",
-          "median": 40880.0,
+          "median": 40500.0,
           "p25": 40000.0,
-          "p75": 41000.0,
-          "iqr": 1000.0,
-          "units_per_day": 411.0,
+          "p75": 41556.0,
+          "iqr": 1556.0,
+          "units_per_day": 239.0,
           "trend": "flat",
-          "volatility": 2.2,
+          "volatility": 1.5,
           "sample_size": 200,
-          "min_buyout": 41499.0,
+          "min_buyout": 39999.0,
           "buy_max_unit": 34545.0
         }
       },
       "active_lots": [
         {
-          "buyout_price": 41499,
-          "unit_buyout": 41499.0,
+          "buyout_price": 39999,
+          "unit_buyout": 39999.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41499,
-          "unit_buyout": 41499.0,
-          "amount": 1,
-          "start_price": 41000,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 41499,
-          "unit_buyout": 41499.0,
-          "amount": 1,
-          "start_price": 41000,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 41500,
-          "unit_buyout": 41500.0,
+          "buyout_price": 39999,
+          "unit_buyout": 39999.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41500,
-          "unit_buyout": 41500.0,
+          "buyout_price": 39999,
+          "unit_buyout": 39999.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41500,
-          "unit_buyout": 41500.0,
+          "buyout_price": 39999,
+          "unit_buyout": 39999.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41500,
-          "unit_buyout": 41500.0,
+          "buyout_price": 39999,
+          "unit_buyout": 39999.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41500,
-          "unit_buyout": 41500.0,
+          "buyout_price": 39999,
+          "unit_buyout": 39999.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41500,
-          "unit_buyout": 41500.0,
+          "buyout_price": 39999,
+          "unit_buyout": 39999.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41900,
-          "unit_buyout": 41900.0,
+          "buyout_price": 40000,
+          "unit_buyout": 40000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41900,
-          "unit_buyout": 41900.0,
+          "buyout_price": 40000,
+          "unit_buyout": 40000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41900,
-          "unit_buyout": 41900.0,
+          "buyout_price": 40000,
+          "unit_buyout": 40000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41900,
-          "unit_buyout": 41900.0,
+          "buyout_price": 40000,
+          "unit_buyout": 40000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41900,
-          "unit_buyout": 41900.0,
+          "buyout_price": 40000,
+          "unit_buyout": 40000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41900,
-          "unit_buyout": 41900.0,
+          "buyout_price": 40000,
+          "unit_buyout": 40000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41999,
-          "unit_buyout": 41999.0,
-          "amount": 1,
-          "start_price": 41998,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 41999,
-          "unit_buyout": 41999.0,
-          "amount": 1,
-          "start_price": 41998,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 41999,
-          "unit_buyout": 41999.0,
-          "amount": 1,
-          "start_price": 41998,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 41999,
-          "unit_buyout": 41999.0,
-          "amount": 1,
-          "start_price": 41998,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 41999,
-          "unit_buyout": 41999.0,
+          "buyout_price": 40000,
+          "unit_buyout": 40000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41999,
-          "unit_buyout": 41999.0,
+          "buyout_price": 40500,
+          "unit_buyout": 40500.0,
+          "amount": 1,
+          "start_price": 1,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 40500,
+          "unit_buyout": 40500.0,
+          "amount": 1,
+          "start_price": 1,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 40500,
+          "unit_buyout": 40500.0,
+          "amount": 1,
+          "start_price": 1,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 40500,
+          "unit_buyout": 40500.0,
+          "amount": 1,
+          "start_price": 1,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 40500,
+          "unit_buyout": 40500.0,
+          "amount": 1,
+          "start_price": 1,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 40500,
+          "unit_buyout": 40500.0,
+          "amount": 1,
+          "start_price": 1,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 40500,
+          "unit_buyout": 40500.0,
+          "amount": 1,
+          "start_price": 1,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 40999,
+          "unit_buyout": 40999.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 41999,
-          "unit_buyout": 41999.0,
-          "amount": 1,
-          "start_price": 41998,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 41999,
-          "unit_buyout": 41999.0,
+          "buyout_price": 40999,
+          "unit_buyout": 40999.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 42000,
-          "unit_buyout": 42000.0,
+          "buyout_price": 41000,
+          "unit_buyout": 41000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 42000,
-          "unit_buyout": 42000.0,
+          "buyout_price": 41000,
+          "unit_buyout": 41000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 42000,
-          "unit_buyout": 42000.0,
+          "buyout_price": 41000,
+          "unit_buyout": 41000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 42000,
-          "unit_buyout": 42000.0,
+          "buyout_price": 43000,
+          "unit_buyout": 43000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 42000,
-          "unit_buyout": 42000.0,
+          "buyout_price": 43900,
+          "unit_buyout": 43900.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 42000,
-          "unit_buyout": 42000.0,
+          "buyout_price": 43900,
+          "unit_buyout": 43900.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 42000,
-          "unit_buyout": 42000.0,
+          "buyout_price": 43900,
+          "unit_buyout": 43900.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
@@ -885,353 +885,353 @@
       ],
       "recent_sales": [
         {
-          "price": 39999,
-          "unit_price": 39999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:54",
-          "segment_key": "default"
-        },
-        {
-          "price": 39999,
-          "unit_price": 39999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:54",
-          "segment_key": "default"
-        },
-        {
-          "price": 39000,
+          "price": 117000,
           "unit_price": 39000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:54",
+          "amount": 3,
+          "sold_at": "07.12 04:00",
           "segment_key": "default"
         },
         {
-          "price": 39999,
-          "unit_price": 39999.0,
+          "price": 38888,
+          "unit_price": 38888.0,
           "amount": 1,
-          "sold_at": "06.12 22:54",
+          "sold_at": "07.12 03:55",
           "segment_key": "default"
         },
         {
-          "price": 39000,
-          "unit_price": 39000.0,
+          "price": 37000,
+          "unit_price": 37000.0,
           "amount": 1,
-          "sold_at": "06.12 22:54",
+          "sold_at": "07.12 03:52",
           "segment_key": "default"
         },
         {
-          "price": 39999,
-          "unit_price": 39999.0,
+          "price": 37000,
+          "unit_price": 37000.0,
           "amount": 1,
-          "sold_at": "06.12 22:54",
+          "sold_at": "07.12 03:52",
           "segment_key": "default"
         },
         {
-          "price": 39999,
-          "unit_price": 39999.0,
+          "price": 37000,
+          "unit_price": 37000.0,
           "amount": 1,
-          "sold_at": "06.12 22:53",
+          "sold_at": "07.12 03:52",
           "segment_key": "default"
         },
         {
-          "price": 39999,
-          "unit_price": 39999.0,
+          "price": 37000,
+          "unit_price": 37000.0,
           "amount": 1,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 39999,
-          "unit_price": 39999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 39999,
-          "unit_price": 39999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 39999,
-          "unit_price": 39999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 39999,
-          "unit_price": 39999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 39999,
-          "unit_price": 39999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 201000,
-          "unit_price": 40200.0,
-          "amount": 5,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 41000,
-          "unit_price": 41000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "default"
-        },
-        {
-          "price": 39999,
-          "unit_price": 39999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "default"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "default"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "default"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:51",
-          "segment_key": "default"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:51",
-          "segment_key": "default"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:51",
-          "segment_key": "default"
-        },
-        {
-          "price": 40880,
-          "unit_price": 40880.0,
-          "amount": 1,
-          "sold_at": "06.12 22:51",
-          "segment_key": "default"
-        },
-        {
-          "price": 40880,
-          "unit_price": 40880.0,
-          "amount": 1,
-          "sold_at": "06.12 22:51",
-          "segment_key": "default"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:51",
-          "segment_key": "default"
-        },
-        {
-          "price": 40880,
-          "unit_price": 40880.0,
-          "amount": 1,
-          "sold_at": "06.12 22:51",
-          "segment_key": "default"
-        },
-        {
-          "price": 40880,
-          "unit_price": 40880.0,
-          "amount": 1,
-          "sold_at": "06.12 22:51",
-          "segment_key": "default"
-        },
-        {
-          "price": 40880,
-          "unit_price": 40880.0,
-          "amount": 1,
-          "sold_at": "06.12 22:51",
-          "segment_key": "default"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:50",
-          "segment_key": "default"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:50",
-          "segment_key": "default"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:50",
-          "segment_key": "default"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:50",
-          "segment_key": "default"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:50",
-          "segment_key": "default"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:50",
-          "segment_key": "default"
-        },
-        {
-          "price": 40880,
-          "unit_price": 40880.0,
-          "amount": 1,
-          "sold_at": "06.12 22:50",
-          "segment_key": "default"
-        },
-        {
-          "price": 40880,
-          "unit_price": 40880.0,
-          "amount": 1,
-          "sold_at": "06.12 22:50",
-          "segment_key": "default"
-        },
-        {
-          "price": 40880,
-          "unit_price": 40880.0,
-          "amount": 1,
-          "sold_at": "06.12 22:49",
-          "segment_key": "default"
-        },
-        {
-          "price": 41000,
-          "unit_price": 41000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:49",
-          "segment_key": "default"
-        },
-        {
-          "price": 41000,
-          "unit_price": 41000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:49",
-          "segment_key": "default"
-        },
-        {
-          "price": 41000,
-          "unit_price": 41000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:49",
+          "sold_at": "07.12 03:52",
           "segment_key": "default"
         },
         {
           "price": 40500,
           "unit_price": 40500.0,
           "amount": 1,
-          "sold_at": "06.12 22:49",
+          "sold_at": "07.12 03:48",
           "segment_key": "default"
         },
         {
-          "price": 39999,
-          "unit_price": 39999.0,
+          "price": 40500,
+          "unit_price": 40500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:48",
           "segment_key": "default"
         },
         {
-          "price": 39999,
-          "unit_price": 39999.0,
+          "price": 40500,
+          "unit_price": 40500.0,
           "amount": 1,
-          "sold_at": "06.12 22:48",
+          "sold_at": "07.12 03:48",
           "segment_key": "default"
         },
         {
-          "price": 39999,
-          "unit_price": 39999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:48",
-          "segment_key": "default"
-        },
-        {
-          "price": 41000,
-          "unit_price": 41000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:47",
-          "segment_key": "default"
-        },
-        {
-          "price": 41000,
-          "unit_price": 41000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:47",
-          "segment_key": "default"
-        },
-        {
-          "price": 41000,
-          "unit_price": 41000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:46",
-          "segment_key": "default"
-        },
-        {
-          "price": 41000,
-          "unit_price": 41000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:46",
-          "segment_key": "default"
-        },
-        {
-          "price": 1000000,
+          "price": 40000,
           "unit_price": 40000.0,
-          "amount": 25,
-          "sold_at": "06.12 22:46",
+          "amount": 1,
+          "sold_at": "07.12 03:48",
           "segment_key": "default"
         },
         {
-          "price": 927000,
-          "unit_price": 46350.0,
-          "amount": 20,
-          "sold_at": "06.12 22:46",
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:48",
           "segment_key": "default"
         },
         {
-          "price": 925000,
-          "unit_price": 46250.0,
-          "amount": 20,
-          "sold_at": "06.12 22:46",
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:48",
+          "segment_key": "default"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:48",
+          "segment_key": "default"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:48",
+          "segment_key": "default"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:48",
+          "segment_key": "default"
+        },
+        {
+          "price": 39000,
+          "unit_price": 39000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:48",
+          "segment_key": "default"
+        },
+        {
+          "price": 35000,
+          "unit_price": 35000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:47",
+          "segment_key": "default"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:47",
+          "segment_key": "default"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:46",
+          "segment_key": "default"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:46",
+          "segment_key": "default"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:46",
+          "segment_key": "default"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:46",
+          "segment_key": "default"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:46",
+          "segment_key": "default"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:46",
+          "segment_key": "default"
+        },
+        {
+          "price": 39000,
+          "unit_price": 39000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:46",
+          "segment_key": "default"
+        },
+        {
+          "price": 39000,
+          "unit_price": 39000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:46",
+          "segment_key": "default"
+        },
+        {
+          "price": 39000,
+          "unit_price": 39000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:46",
+          "segment_key": "default"
+        },
+        {
+          "price": 36000,
+          "unit_price": 36000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 36000,
+          "unit_price": 36000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 36000,
+          "unit_price": 36000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 36000,
+          "unit_price": 36000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 36000,
+          "unit_price": 36000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:43",
+          "segment_key": "default"
+        },
+        {
+          "price": 36000,
+          "unit_price": 36000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:43",
+          "segment_key": "default"
+        },
+        {
+          "price": 36000,
+          "unit_price": 36000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:43",
+          "segment_key": "default"
+        },
+        {
+          "price": 36000,
+          "unit_price": 36000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:43",
+          "segment_key": "default"
+        },
+        {
+          "price": 36000,
+          "unit_price": 36000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:43",
+          "segment_key": "default"
+        },
+        {
+          "price": 37000,
+          "unit_price": 37000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:42",
+          "segment_key": "default"
+        },
+        {
+          "price": 38000,
+          "unit_price": 38000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:42",
+          "segment_key": "default"
+        },
+        {
+          "price": 38000,
+          "unit_price": 38000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:42",
+          "segment_key": "default"
+        },
+        {
+          "price": 37999,
+          "unit_price": 37999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:42",
+          "segment_key": "default"
+        },
+        {
+          "price": 37999,
+          "unit_price": 37999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:42",
+          "segment_key": "default"
+        },
+        {
+          "price": 37999,
+          "unit_price": 37999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:42",
+          "segment_key": "default"
+        },
+        {
+          "price": 415555,
+          "unit_price": 41556.0,
+          "amount": 10,
+          "sold_at": "07.12 03:40",
+          "segment_key": "default"
+        },
+        {
+          "price": 35000,
+          "unit_price": 35000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:35",
+          "segment_key": "default"
+        },
+        {
+          "price": 415555,
+          "unit_price": 41556.0,
+          "amount": 10,
+          "sold_at": "07.12 03:32",
+          "segment_key": "default"
+        },
+        {
+          "price": 415555,
+          "unit_price": 41556.0,
+          "amount": 10,
+          "sold_at": "07.12 03:32",
+          "segment_key": "default"
+        },
+        {
+          "price": 43900,
+          "unit_price": 43900.0,
+          "amount": 1,
+          "sold_at": "07.12 03:26",
+          "segment_key": "default"
+        },
+        {
+          "price": 43900,
+          "unit_price": 43900.0,
+          "amount": 1,
+          "sold_at": "07.12 03:26",
+          "segment_key": "default"
+        },
+        {
+          "price": 43900,
+          "unit_price": 43900.0,
+          "amount": 1,
+          "sold_at": "07.12 03:26",
+          "segment_key": "default"
+        },
+        {
+          "price": 42000,
+          "unit_price": 42000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:26",
           "segment_key": "default"
         }
       ]
@@ -1242,76 +1242,116 @@
       "category": "other",
       "rank": "RANK_STALKER",
       "icon_path": "/icons/other/l0og1.png",
-      "total_active_lots": 218,
+      "total_active_lots": 192,
       "segments": {
         "default": {
           "label": "Стандарт",
-          "median": 9182.0,
-          "p25": 8999.0,
+          "median": 9998.0,
+          "p25": 9000.0,
           "p75": 10000.0,
-          "iqr": 1001.0,
-          "units_per_day": 356.0,
+          "iqr": 1000.0,
+          "units_per_day": 562.0,
           "trend": "flat",
-          "volatility": 7.4,
+          "volatility": 5.0,
           "sample_size": 200,
-          "min_buyout": 9998.0,
-          "buy_max_unit": 7772.0
+          "min_buyout": 8000.0,
+          "buy_max_unit": 7773.0
         }
       },
       "active_lots": [
         {
-          "buyout_price": 9998,
-          "unit_buyout": 9998.0,
+          "buyout_price": 8000,
+          "unit_buyout": 8000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 9999,
-          "unit_buyout": 9999.0,
+          "buyout_price": 8000,
+          "unit_buyout": 8000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 9999,
-          "unit_buyout": 9999.0,
+          "buyout_price": 8888,
+          "unit_buyout": 8888.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 9999,
-          "unit_buyout": 9999.0,
+          "buyout_price": 8888,
+          "unit_buyout": 8888.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 9999,
-          "unit_buyout": 9999.0,
+          "buyout_price": 8999,
+          "unit_buyout": 8999.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 10000,
-          "unit_buyout": 10000.0,
+          "buyout_price": 8999,
+          "unit_buyout": 8999.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 10999,
-          "unit_buyout": 10999.0,
+          "buyout_price": 8999,
+          "unit_buyout": 8999.0,
           "amount": 1,
-          "start_price": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 9355,
+          "unit_buyout": 9355.0,
+          "amount": 1,
+          "start_price": 9255,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 9500,
+          "unit_buyout": 9500.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 9500,
+          "unit_buyout": 9500.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 9800,
+          "unit_buyout": 9800.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 9898,
+          "unit_buyout": 9898.0,
+          "amount": 1,
+          "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
@@ -1324,24 +1364,32 @@
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 11555,
-          "unit_buyout": 11555.0,
+          "buyout_price": 11000,
+          "unit_buyout": 11000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 11555,
-          "unit_buyout": 11555.0,
+          "buyout_price": 11000,
+          "unit_buyout": 11000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 11555,
-          "unit_buyout": 11555.0,
+          "buyout_price": 11000,
+          "unit_buyout": 11000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 11000,
+          "unit_buyout": 11000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
@@ -1356,10 +1404,42 @@
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 11999,
-          "unit_buyout": 11999.0,
+          "buyout_price": 11900,
+          "unit_buyout": 11900.0,
           "amount": 1,
-          "start_price": 11111,
+          "start_price": 11899,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 11900,
+          "unit_buyout": 11900.0,
+          "amount": 1,
+          "start_price": 11899,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 11900,
+          "unit_buyout": 11900.0,
+          "amount": 1,
+          "start_price": 11899,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 11900,
+          "unit_buyout": 11900.0,
+          "amount": 1,
+          "start_price": 11899,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 11900,
+          "unit_buyout": 11900.0,
+          "amount": 1,
+          "start_price": 11899,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
@@ -1380,90 +1460,10 @@
           "segment_label": "Стандарт"
         },
         {
-          "buyout_price": 12000,
-          "unit_buyout": 12000.0,
+          "buyout_price": 11999,
+          "unit_buyout": 11999.0,
           "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 12000,
-          "unit_buyout": 12000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 12000,
-          "unit_buyout": 12000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 12000,
-          "unit_buyout": 12000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 12000,
-          "unit_buyout": 12000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 12000,
-          "unit_buyout": 12000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 12000,
-          "unit_buyout": 12000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 12000,
-          "unit_buyout": 12000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 12000,
-          "unit_buyout": 12000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 12000,
-          "unit_buyout": 12000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 12000,
-          "unit_buyout": 12000.0,
-          "amount": 1,
-          "start_price": 0,
+          "start_price": 11111,
           "segment_key": "default",
           "segment_label": "Стандарт"
         },
@@ -1502,353 +1502,353 @@
       ],
       "recent_sales": [
         {
-          "price": 8999,
-          "unit_price": 8999.0,
+          "price": 7444,
+          "unit_price": 7444.0,
           "amount": 1,
-          "sold_at": "06.12 22:54",
+          "sold_at": "07.12 04:04",
           "segment_key": "default"
         },
         {
-          "price": 8999,
-          "unit_price": 8999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:54",
-          "segment_key": "default"
-        },
-        {
-          "price": 8999,
-          "unit_price": 8999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:54",
-          "segment_key": "default"
-        },
-        {
-          "price": 8999,
-          "unit_price": 8999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:54",
-          "segment_key": "default"
-        },
-        {
-          "price": 8999,
-          "unit_price": 8999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:54",
-          "segment_key": "default"
-        },
-        {
-          "price": 8999,
-          "unit_price": 8999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 8999,
-          "unit_price": 8999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 8999,
-          "unit_price": 8999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 8999,
-          "unit_price": 8999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 8999,
-          "unit_price": 8999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 8999,
-          "unit_price": 8999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 8999,
-          "unit_price": 8999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 8999,
-          "unit_price": 8999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "default"
-        },
-        {
-          "price": 8999,
-          "unit_price": 8999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "default"
-        },
-        {
-          "price": 1088000,
-          "unit_price": 10880.0,
-          "amount": 100,
-          "sold_at": "06.12 22:46",
-          "segment_key": "default"
-        },
-        {
-          "price": 18999,
-          "unit_price": 6333.0,
+          "price": 22527,
+          "unit_price": 7509.0,
           "amount": 3,
-          "sold_at": "06.12 22:46",
+          "sold_at": "07.12 04:03",
           "segment_key": "default"
         },
         {
-          "price": 8500,
-          "unit_price": 8500.0,
-          "amount": 1,
-          "sold_at": "06.12 22:41",
+          "price": 17699,
+          "unit_price": 8850.0,
+          "amount": 2,
+          "sold_at": "07.12 04:03",
           "segment_key": "default"
         },
         {
-          "price": 8500,
-          "unit_price": 8500.0,
+          "price": 8000,
+          "unit_price": 8000.0,
           "amount": 1,
-          "sold_at": "06.12 22:41",
+          "sold_at": "07.12 04:03",
+          "segment_key": "default"
+        },
+        {
+          "price": 579999,
+          "unit_price": 10741.0,
+          "amount": 54,
+          "sold_at": "07.12 03:57",
+          "segment_key": "default"
+        },
+        {
+          "price": 20000,
+          "unit_price": 6667.0,
+          "amount": 3,
+          "sold_at": "07.12 03:55",
+          "segment_key": "default"
+        },
+        {
+          "price": 285000,
+          "unit_price": 9828.0,
+          "amount": 29,
+          "sold_at": "07.12 03:54",
+          "segment_key": "default"
+        },
+        {
+          "price": 10000,
+          "unit_price": 10000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:53",
+          "segment_key": "default"
+        },
+        {
+          "price": 10000,
+          "unit_price": 10000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:53",
+          "segment_key": "default"
+        },
+        {
+          "price": 10000,
+          "unit_price": 10000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:53",
+          "segment_key": "default"
+        },
+        {
+          "price": 9999,
+          "unit_price": 9999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:52",
+          "segment_key": "default"
+        },
+        {
+          "price": 18000,
+          "unit_price": 9000.0,
+          "amount": 2,
+          "sold_at": "07.12 03:39",
           "segment_key": "default"
         },
         {
           "price": 24000,
           "unit_price": 8000.0,
           "amount": 3,
-          "sold_at": "06.12 22:41",
+          "sold_at": "07.12 03:28",
           "segment_key": "default"
         },
         {
-          "price": 8500,
-          "unit_price": 8500.0,
+          "price": 8999,
+          "unit_price": 8999.0,
           "amount": 1,
-          "sold_at": "06.12 22:41",
-          "segment_key": "default"
-        },
-        {
-          "price": 9000,
-          "unit_price": 9000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:39",
-          "segment_key": "default"
-        },
-        {
-          "price": 8888,
-          "unit_price": 8888.0,
-          "amount": 1,
-          "sold_at": "06.12 22:39",
-          "segment_key": "default"
-        },
-        {
-          "price": 44444,
-          "unit_price": 8889.0,
-          "amount": 5,
-          "sold_at": "06.12 22:38",
+          "sold_at": "07.12 03:28",
           "segment_key": "default"
         },
         {
           "price": 27000,
           "unit_price": 9000.0,
           "amount": 3,
-          "sold_at": "06.12 22:37",
+          "sold_at": "07.12 03:28",
           "segment_key": "default"
         },
         {
-          "price": 15000,
-          "unit_price": 7500.0,
-          "amount": 2,
-          "sold_at": "06.12 22:37",
+          "price": 599799,
+          "unit_price": 11996.0,
+          "amount": 50,
+          "sold_at": "07.12 03:25",
           "segment_key": "default"
         },
         {
-          "price": 7900,
-          "unit_price": 7900.0,
+          "price": 72000,
+          "unit_price": 9000.0,
+          "amount": 8,
+          "sold_at": "07.12 03:17",
+          "segment_key": "default"
+        },
+        {
+          "price": 9000,
+          "unit_price": 9000.0,
           "amount": 1,
-          "sold_at": "06.12 22:37",
+          "sold_at": "07.12 03:17",
           "segment_key": "default"
         },
         {
-          "price": 7900,
-          "unit_price": 7900.0,
+          "price": 1086900,
+          "unit_price": 10869.0,
+          "amount": 100,
+          "sold_at": "07.12 03:15",
+          "segment_key": "default"
+        },
+        {
+          "price": 9000,
+          "unit_price": 9000.0,
           "amount": 1,
-          "sold_at": "06.12 22:37",
+          "sold_at": "07.12 03:04",
           "segment_key": "default"
         },
         {
-          "price": 10000,
-          "unit_price": 10000.0,
+          "price": 9000,
+          "unit_price": 9000.0,
           "amount": 1,
-          "sold_at": "06.12 22:33",
+          "sold_at": "07.12 03:04",
           "segment_key": "default"
         },
         {
-          "price": 10000,
-          "unit_price": 10000.0,
+          "price": 9000,
+          "unit_price": 9000.0,
           "amount": 1,
-          "sold_at": "06.12 22:33",
+          "sold_at": "07.12 03:04",
           "segment_key": "default"
         },
         {
-          "price": 9800,
-          "unit_price": 9800.0,
-          "amount": 1,
-          "sold_at": "06.12 22:33",
-          "segment_key": "default"
-        },
-        {
-          "price": 9800,
-          "unit_price": 9800.0,
-          "amount": 1,
-          "sold_at": "06.12 22:33",
-          "segment_key": "default"
-        },
-        {
-          "price": 9550,
-          "unit_price": 9550.0,
-          "amount": 1,
-          "sold_at": "06.12 22:33",
-          "segment_key": "default"
-        },
-        {
-          "price": 46111,
-          "unit_price": 9222.0,
-          "amount": 5,
-          "sold_at": "06.12 22:32",
-          "segment_key": "default"
-        },
-        {
-          "price": 9300,
-          "unit_price": 9300.0,
-          "amount": 1,
-          "sold_at": "06.12 22:31",
-          "segment_key": "default"
-        },
-        {
-          "price": 9550,
-          "unit_price": 9550.0,
-          "amount": 1,
-          "sold_at": "06.12 22:31",
-          "segment_key": "default"
-        },
-        {
-          "price": 150000,
-          "unit_price": 15000.0,
+          "price": 120000,
+          "unit_price": 12000.0,
           "amount": 10,
-          "sold_at": "06.12 22:28",
+          "sold_at": "07.12 02:55",
           "segment_key": "default"
         },
         {
-          "price": 9550,
-          "unit_price": 9550.0,
-          "amount": 1,
-          "sold_at": "06.12 22:25",
-          "segment_key": "default"
-        },
-        {
-          "price": 100000,
-          "unit_price": 9091.0,
-          "amount": 11,
-          "sold_at": "06.12 22:23",
-          "segment_key": "default"
-        },
-        {
-          "price": 19000,
-          "unit_price": 9500.0,
+          "price": 20000,
+          "unit_price": 10000.0,
           "amount": 2,
-          "sold_at": "06.12 22:23",
+          "sold_at": "07.12 02:55",
           "segment_key": "default"
         },
         {
-          "price": 65000,
-          "unit_price": 9286.0,
-          "amount": 7,
-          "sold_at": "06.12 22:17",
+          "price": 90000,
+          "unit_price": 11250.0,
+          "amount": 8,
+          "sold_at": "07.12 02:54",
           "segment_key": "default"
         },
         {
-          "price": 9000,
-          "unit_price": 9000.0,
+          "price": 42000,
+          "unit_price": 10500.0,
+          "amount": 4,
+          "sold_at": "07.12 02:52",
+          "segment_key": "default"
+        },
+        {
+          "price": 10500,
+          "unit_price": 10500.0,
           "amount": 1,
-          "sold_at": "06.12 22:17",
+          "sold_at": "07.12 02:51",
           "segment_key": "default"
         },
         {
-          "price": 55000,
-          "unit_price": 9167.0,
-          "amount": 6,
-          "sold_at": "06.12 22:17",
-          "segment_key": "default"
-        },
-        {
-          "price": 9000,
-          "unit_price": 9000.0,
+          "price": 10500,
+          "unit_price": 10500.0,
           "amount": 1,
-          "sold_at": "06.12 22:17",
+          "sold_at": "07.12 02:51",
           "segment_key": "default"
         },
         {
-          "price": 10999,
-          "unit_price": 10999.0,
+          "price": 10500,
+          "unit_price": 10500.0,
           "amount": 1,
-          "sold_at": "06.12 22:15",
+          "sold_at": "07.12 02:51",
           "segment_key": "default"
         },
         {
-          "price": 10999,
-          "unit_price": 10999.0,
+          "price": 10500,
+          "unit_price": 10500.0,
           "amount": 1,
-          "sold_at": "06.12 22:15",
+          "sold_at": "07.12 02:51",
           "segment_key": "default"
         },
         {
-          "price": 10999,
-          "unit_price": 10999.0,
+          "price": 10500,
+          "unit_price": 10500.0,
           "amount": 1,
-          "sold_at": "06.12 22:15",
-          "segment_key": "default"
-        },
-        {
-          "price": 10999,
-          "unit_price": 10999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:15",
-          "segment_key": "default"
-        },
-        {
-          "price": 10900,
-          "unit_price": 10900.0,
-          "amount": 1,
-          "sold_at": "06.12 22:15",
-          "segment_key": "default"
-        },
-        {
-          "price": 10900,
-          "unit_price": 10900.0,
-          "amount": 1,
-          "sold_at": "06.12 22:15",
+          "sold_at": "07.12 02:51",
           "segment_key": "default"
         },
         {
           "price": 10000,
           "unit_price": 10000.0,
           "amount": 1,
-          "sold_at": "06.12 22:15",
+          "sold_at": "07.12 02:51",
+          "segment_key": "default"
+        },
+        {
+          "price": 52000,
+          "unit_price": 10400.0,
+          "amount": 5,
+          "sold_at": "07.12 02:51",
+          "segment_key": "default"
+        },
+        {
+          "price": 10000,
+          "unit_price": 10000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:51",
+          "segment_key": "default"
+        },
+        {
+          "price": 10000,
+          "unit_price": 10000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:51",
+          "segment_key": "default"
+        },
+        {
+          "price": 90000,
+          "unit_price": 10000.0,
+          "amount": 9,
+          "sold_at": "07.12 02:51",
+          "segment_key": "default"
+        },
+        {
+          "price": 10000,
+          "unit_price": 10000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:51",
+          "segment_key": "default"
+        },
+        {
+          "price": 10000,
+          "unit_price": 10000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:51",
+          "segment_key": "default"
+        },
+        {
+          "price": 50000,
+          "unit_price": 8333.0,
+          "amount": 6,
+          "sold_at": "07.12 02:45",
+          "segment_key": "default"
+        },
+        {
+          "price": 9000,
+          "unit_price": 9000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:34",
+          "segment_key": "default"
+        },
+        {
+          "price": 20000,
+          "unit_price": 10000.0,
+          "amount": 2,
+          "sold_at": "07.12 02:33",
+          "segment_key": "default"
+        },
+        {
+          "price": 9000,
+          "unit_price": 9000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:30",
+          "segment_key": "default"
+        },
+        {
+          "price": 165000,
+          "unit_price": 11000.0,
+          "amount": 15,
+          "sold_at": "07.12 02:19",
+          "segment_key": "default"
+        },
+        {
+          "price": 192000,
+          "unit_price": 12000.0,
+          "amount": 16,
+          "sold_at": "07.12 02:19",
+          "segment_key": "default"
+        },
+        {
+          "price": 23000,
+          "unit_price": 7667.0,
+          "amount": 3,
+          "sold_at": "07.12 02:16",
+          "segment_key": "default"
+        },
+        {
+          "price": 10000,
+          "unit_price": 10000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:16",
+          "segment_key": "default"
+        },
+        {
+          "price": 10000,
+          "unit_price": 10000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:16",
+          "segment_key": "default"
+        },
+        {
+          "price": 10000,
+          "unit_price": 10000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:15",
+          "segment_key": "default"
+        },
+        {
+          "price": 11555,
+          "unit_price": 11555.0,
+          "amount": 1,
+          "sold_at": "07.12 02:06",
+          "segment_key": "default"
+        },
+        {
+          "price": 10999,
+          "unit_price": 10999.0,
+          "amount": 1,
+          "sold_at": "07.12 02:06",
           "segment_key": "default"
         }
       ]
@@ -1859,154 +1859,26 @@
       "category": "other",
       "rank": "RANK_VETERAN",
       "icon_path": "/icons/other/zzwmm.png",
-      "total_active_lots": 261,
+      "total_active_lots": 242,
       "segments": {
         "default": {
           "label": "Стандарт",
           "median": 299999.0,
-          "p25": 290000.0,
-          "p75": 300000.0,
-          "iqr": 10000.0,
-          "units_per_day": 160.0,
+          "p25": 287846.0,
+          "p75": 309000.0,
+          "iqr": 21154.0,
+          "units_per_day": 167.0,
           "trend": "flat",
-          "volatility": 2.0,
+          "volatility": 3.3,
           "sample_size": 200,
-          "min_buyout": 285000.0,
-          "buy_max_unit": 250455.0
+          "min_buyout": 318995.0,
+          "buy_max_unit": 248595.0
         }
       },
       "active_lots": [
         {
-          "buyout_price": 285000,
-          "unit_buyout": 285000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 288888,
-          "unit_buyout": 288888.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 288888,
-          "unit_buyout": 288888.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 298999,
-          "unit_buyout": 298999.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 298999,
-          "unit_buyout": 298999.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 299999,
-          "unit_buyout": 299999.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 300000,
-          "unit_buyout": 300000.0,
-          "amount": 1,
-          "start_price": 299999,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 300000,
-          "unit_buyout": 300000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 300000,
-          "unit_buyout": 300000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 309000,
-          "unit_buyout": 309000.0,
-          "amount": 1,
-          "start_price": 308999,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 309999,
-          "unit_buyout": 309999.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 310000,
-          "unit_buyout": 310000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 310000,
-          "unit_buyout": 310000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 310000,
-          "unit_buyout": 310000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 310000,
-          "unit_buyout": 310000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 310000,
-          "unit_buyout": 310000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
-        },
-        {
-          "buyout_price": 310000,
-          "unit_buyout": 310000.0,
+          "buyout_price": 318995,
+          "unit_buyout": 318995.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
@@ -2111,6 +1983,134 @@
         {
           "buyout_price": 318995,
           "unit_buyout": 318995.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "default",
+          "segment_label": "Стандарт"
+        },
+        {
+          "buyout_price": 319000,
+          "unit_buyout": 319000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "default",
@@ -2119,353 +2119,353 @@
       ],
       "recent_sales": [
         {
-          "price": 1700000,
-          "unit_price": 340000.0,
-          "amount": 5,
-          "sold_at": "06.12 22:43",
-          "segment_key": "default"
-        },
-        {
-          "price": 1650000,
-          "unit_price": 330000.0,
-          "amount": 5,
-          "sold_at": "06.12 22:43",
-          "segment_key": "default"
-        },
-        {
-          "price": 299999,
-          "unit_price": 299999.0,
+          "price": 318995,
+          "unit_price": 318995.0,
           "amount": 1,
-          "sold_at": "06.12 22:34",
+          "sold_at": "07.12 03:59",
           "segment_key": "default"
         },
         {
-          "price": 300000,
+          "price": 317000,
+          "unit_price": 317000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:59",
+          "segment_key": "default"
+        },
+        {
+          "price": 317000,
+          "unit_price": 317000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:59",
+          "segment_key": "default"
+        },
+        {
+          "price": 270000,
+          "unit_price": 270000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 260000,
+          "unit_price": 260000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 270000,
+          "unit_price": 270000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 260000,
+          "unit_price": 260000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 260000,
+          "unit_price": 260000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 259999,
+          "unit_price": 259999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 259999,
+          "unit_price": 259999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 259999,
+          "unit_price": 259999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 259999,
+          "unit_price": 259999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 270000,
+          "unit_price": 270000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:38",
+          "segment_key": "default"
+        },
+        {
+          "price": 605000,
+          "unit_price": 302500.0,
+          "amount": 2,
+          "sold_at": "07.12 03:31",
+          "segment_key": "default"
+        },
+        {
+          "price": 600000,
           "unit_price": 300000.0,
+          "amount": 2,
+          "sold_at": "07.12 03:31",
+          "segment_key": "default"
+        },
+        {
+          "price": 600000,
+          "unit_price": 300000.0,
+          "amount": 2,
+          "sold_at": "07.12 03:31",
+          "segment_key": "default"
+        },
+        {
+          "price": 600000,
+          "unit_price": 300000.0,
+          "amount": 2,
+          "sold_at": "07.12 03:31",
+          "segment_key": "default"
+        },
+        {
+          "price": 600000,
+          "unit_price": 300000.0,
+          "amount": 2,
+          "sold_at": "07.12 03:31",
+          "segment_key": "default"
+        },
+        {
+          "price": 600000,
+          "unit_price": 300000.0,
+          "amount": 2,
+          "sold_at": "07.12 03:31",
+          "segment_key": "default"
+        },
+        {
+          "price": 600000,
+          "unit_price": 300000.0,
+          "amount": 2,
+          "sold_at": "07.12 03:31",
+          "segment_key": "default"
+        },
+        {
+          "price": 310000,
+          "unit_price": 310000.0,
           "amount": 1,
-          "sold_at": "06.12 22:31",
+          "sold_at": "07.12 03:31",
           "segment_key": "default"
         },
         {
-          "price": 299999,
-          "unit_price": 299999.0,
+          "price": 310000,
+          "unit_price": 310000.0,
           "amount": 1,
-          "sold_at": "06.12 22:31",
+          "sold_at": "07.12 03:30",
           "segment_key": "default"
         },
         {
-          "price": 290000,
-          "unit_price": 290000.0,
+          "price": 310000,
+          "unit_price": 310000.0,
           "amount": 1,
-          "sold_at": "06.12 22:30",
+          "sold_at": "07.12 03:30",
           "segment_key": "default"
         },
         {
-          "price": 280000,
-          "unit_price": 280000.0,
+          "price": 310000,
+          "unit_price": 310000.0,
           "amount": 1,
-          "sold_at": "06.12 22:20",
+          "sold_at": "07.12 03:30",
           "segment_key": "default"
         },
         {
-          "price": 41000000,
-          "unit_price": 410000.0,
-          "amount": 100,
-          "sold_at": "06.12 22:16",
+          "price": 310000,
+          "unit_price": 310000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:30",
           "segment_key": "default"
         },
         {
-          "price": 3498888,
-          "unit_price": 349889.0,
-          "amount": 10,
-          "sold_at": "06.12 22:15",
+          "price": 310000,
+          "unit_price": 310000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:30",
           "segment_key": "default"
         },
         {
-          "price": 3498888,
-          "unit_price": 349889.0,
-          "amount": 10,
-          "sold_at": "06.12 22:14",
+          "price": 310000,
+          "unit_price": 310000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:30",
+          "segment_key": "default"
+        },
+        {
+          "price": 310000,
+          "unit_price": 310000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:30",
+          "segment_key": "default"
+        },
+        {
+          "price": 310000,
+          "unit_price": 310000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:30",
+          "segment_key": "default"
+        },
+        {
+          "price": 310000,
+          "unit_price": 310000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:30",
+          "segment_key": "default"
+        },
+        {
+          "price": 310000,
+          "unit_price": 310000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:30",
+          "segment_key": "default"
+        },
+        {
+          "price": 310000,
+          "unit_price": 310000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:30",
+          "segment_key": "default"
+        },
+        {
+          "price": 309999,
+          "unit_price": 309999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:30",
+          "segment_key": "default"
+        },
+        {
+          "price": 309999,
+          "unit_price": 309999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:30",
+          "segment_key": "default"
+        },
+        {
+          "price": 308000,
+          "unit_price": 308000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:30",
+          "segment_key": "default"
+        },
+        {
+          "price": 308000,
+          "unit_price": 308000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:30",
+          "segment_key": "default"
+        },
+        {
+          "price": 308888,
+          "unit_price": 308888.0,
+          "amount": 1,
+          "sold_at": "07.12 03:11",
+          "segment_key": "default"
+        },
+        {
+          "price": 308888,
+          "unit_price": 308888.0,
+          "amount": 1,
+          "sold_at": "07.12 03:10",
+          "segment_key": "default"
+        },
+        {
+          "price": 308888,
+          "unit_price": 308888.0,
+          "amount": 1,
+          "sold_at": "07.12 03:10",
+          "segment_key": "default"
+        },
+        {
+          "price": 308888,
+          "unit_price": 308888.0,
+          "amount": 1,
+          "sold_at": "07.12 03:10",
+          "segment_key": "default"
+        },
+        {
+          "price": 309999,
+          "unit_price": 309999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:01",
           "segment_key": "default"
         },
         {
           "price": 309000,
           "unit_price": 309000.0,
           "amount": 1,
-          "sold_at": "06.12 22:14",
+          "sold_at": "07.12 03:01",
           "segment_key": "default"
         },
         {
           "price": 309000,
           "unit_price": 309000.0,
           "amount": 1,
-          "sold_at": "06.12 22:13",
-          "segment_key": "default"
-        },
-        {
-          "price": 3498888,
-          "unit_price": 349889.0,
-          "amount": 10,
-          "sold_at": "06.12 22:13",
-          "segment_key": "default"
-        },
-        {
-          "price": 305000,
-          "unit_price": 305000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:13",
-          "segment_key": "default"
-        },
-        {
-          "price": 305000,
-          "unit_price": 305000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:13",
+          "sold_at": "07.12 02:46",
           "segment_key": "default"
         },
         {
           "price": 300000,
           "unit_price": 300000.0,
           "amount": 1,
-          "sold_at": "06.12 22:12",
-          "segment_key": "default"
-        },
-        {
-          "price": 299888,
-          "unit_price": 299888.0,
-          "amount": 1,
-          "sold_at": "06.12 22:12",
-          "segment_key": "default"
-        },
-        {
-          "price": 290000,
-          "unit_price": 290000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:12",
-          "segment_key": "default"
-        },
-        {
-          "price": 290000,
-          "unit_price": 290000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:11",
-          "segment_key": "default"
-        },
-        {
-          "price": 3444444,
-          "unit_price": 344444.0,
-          "amount": 10,
-          "sold_at": "06.12 22:11",
-          "segment_key": "default"
-        },
-        {
-          "price": 290000,
-          "unit_price": 290000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:11",
-          "segment_key": "default"
-        },
-        {
-          "price": 290000,
-          "unit_price": 290000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:11",
-          "segment_key": "default"
-        },
-        {
-          "price": 290000,
-          "unit_price": 290000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:10",
-          "segment_key": "default"
-        },
-        {
-          "price": 299888,
-          "unit_price": 299888.0,
-          "amount": 1,
-          "sold_at": "06.12 22:07",
-          "segment_key": "default"
-        },
-        {
-          "price": 298888,
-          "unit_price": 298888.0,
-          "amount": 1,
-          "sold_at": "06.12 22:07",
-          "segment_key": "default"
-        },
-        {
-          "price": 295000,
-          "unit_price": 295000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:07",
-          "segment_key": "default"
-        },
-        {
-          "price": 295000,
-          "unit_price": 295000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:07",
-          "segment_key": "default"
-        },
-        {
-          "price": 295000,
-          "unit_price": 98333.0,
-          "amount": 3,
-          "sold_at": "06.12 22:05",
-          "segment_key": "default"
-        },
-        {
-          "price": 276000,
-          "unit_price": 276000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:04",
-          "segment_key": "default"
-        },
-        {
-          "price": 276000,
-          "unit_price": 276000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:04",
-          "segment_key": "default"
-        },
-        {
-          "price": 280000,
-          "unit_price": 280000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:01",
-          "segment_key": "default"
-        },
-        {
-          "price": 280000,
-          "unit_price": 280000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:01",
-          "segment_key": "default"
-        },
-        {
-          "price": 280000,
-          "unit_price": 280000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:01",
-          "segment_key": "default"
-        },
-        {
-          "price": 280000,
-          "unit_price": 280000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:01",
-          "segment_key": "default"
-        },
-        {
-          "price": 280000,
-          "unit_price": 280000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:01",
-          "segment_key": "default"
-        },
-        {
-          "price": 280000,
-          "unit_price": 280000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:01",
-          "segment_key": "default"
-        },
-        {
-          "price": 280000,
-          "unit_price": 280000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:01",
-          "segment_key": "default"
-        },
-        {
-          "price": 298888,
-          "unit_price": 298888.0,
-          "amount": 1,
-          "sold_at": "06.12 21:57",
-          "segment_key": "default"
-        },
-        {
-          "price": 3444444,
-          "unit_price": 344444.0,
-          "amount": 10,
-          "sold_at": "06.12 21:56",
-          "segment_key": "default"
-        },
-        {
-          "price": 3444444,
-          "unit_price": 344444.0,
-          "amount": 10,
-          "sold_at": "06.12 21:56",
-          "segment_key": "default"
-        },
-        {
-          "price": 2159999,
-          "unit_price": 360000.0,
-          "amount": 6,
-          "sold_at": "06.12 21:55",
-          "segment_key": "default"
-        },
-        {
-          "price": 2900000,
-          "unit_price": 362500.0,
-          "amount": 8,
-          "sold_at": "06.12 21:54",
-          "segment_key": "default"
-        },
-        {
-          "price": 290000,
-          "unit_price": 290000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 280000,
-          "unit_price": 280000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 280000,
-          "unit_price": 280000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:53",
-          "segment_key": "default"
-        },
-        {
-          "price": 299999,
-          "unit_price": 299999.0,
-          "amount": 1,
-          "sold_at": "06.12 21:50",
-          "segment_key": "default"
-        },
-        {
-          "price": 299999,
-          "unit_price": 299999.0,
-          "amount": 1,
-          "sold_at": "06.12 21:50",
-          "segment_key": "default"
-        },
-        {
-          "price": 2900000,
-          "unit_price": 362500.0,
-          "amount": 8,
-          "sold_at": "06.12 21:45",
+          "sold_at": "07.12 02:46",
           "segment_key": "default"
         },
         {
           "price": 300000,
           "unit_price": 300000.0,
           "amount": 1,
-          "sold_at": "06.12 21:44",
+          "sold_at": "07.12 02:46",
           "segment_key": "default"
         },
         {
-          "price": 319000,
-          "unit_price": 319000.0,
+          "price": 298888,
+          "unit_price": 298888.0,
           "amount": 1,
-          "sold_at": "06.12 21:43",
+          "sold_at": "07.12 02:45",
+          "segment_key": "default"
+        },
+        {
+          "price": 280000,
+          "unit_price": 280000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:45",
+          "segment_key": "default"
+        },
+        {
+          "price": 275000,
+          "unit_price": 275000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 275000,
+          "unit_price": 275000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:44",
+          "segment_key": "default"
+        },
+        {
+          "price": 265000,
+          "unit_price": 265000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:36",
           "segment_key": "default"
         }
       ]
@@ -2481,15 +2481,15 @@
         "q0:p0": {
           "label": "Обычный (+0)",
           "median": 3250000.0,
-          "p25": 3099998.0,
-          "p75": 3273919.0,
-          "iqr": 173921.0,
-          "units_per_day": 13.5,
+          "p25": 3099999.0,
+          "p75": 3266258.0,
+          "iqr": 166259.0,
+          "units_per_day": 13.2,
           "trend": "flat",
           "volatility": 4.6,
           "sample_size": 126,
           "min_buyout": 3250000.0,
-          "buy_max_unit": 2677271.0
+          "buy_max_unit": 2677272.0
         },
         "default": {
           "label": "Стандарт",
@@ -2497,7 +2497,7 @@
           "p25": 3007978.0,
           "p75": 3300000.0,
           "iqr": 292022.0,
-          "units_per_day": 8.2,
+          "units_per_day": 8.0,
           "trend": "flat",
           "volatility": 6.2,
           "sample_size": 74,
@@ -2676,6 +2676,13 @@
         }
       ],
       "recent_sales": [
+        {
+          "price": 3249900,
+          "unit_price": 3249900.0,
+          "amount": 1,
+          "sold_at": "06.12 23:49",
+          "segment_key": "q0:p0"
+        },
         {
           "price": 3250000,
           "unit_price": 3250000.0,
@@ -3018,13 +3025,6 @@
           "amount": 1,
           "sold_at": "05.12 12:47",
           "segment_key": "q0:p0"
-        },
-        {
-          "price": 3200000,
-          "unit_price": 3200000.0,
-          "amount": 1,
-          "sold_at": "05.12 12:12",
-          "segment_key": "default"
         }
       ]
     },
@@ -3034,33 +3034,20 @@
       "category": "containers",
       "rank": "RANK_MASTER",
       "icon_path": "/icons/containers/j3ml.png",
-      "total_active_lots": 9,
+      "total_active_lots": 7,
       "segments": {
         "q0:p0": {
           "label": "Обычный (+0)",
-          "median": 3899005.0,
-          "p25": 3800000.0,
-          "p75": 3999000.0,
-          "iqr": 199000.0,
-          "units_per_day": 3.6,
+          "median": 3900000.0,
+          "p25": 3802273.0,
+          "p75": 3999999.0,
+          "iqr": 197726.0,
+          "units_per_day": 3.7,
           "trend": "flat",
           "volatility": 9.0,
-          "sample_size": 148,
+          "sample_size": 149,
           "min_buyout": 3920000.0,
-          "buy_max_unit": 3281818.0
-        },
-        "default": {
-          "label": "Стандарт",
-          "median": 3896432.0,
-          "p25": 3800000.0,
-          "p75": 3931089.0,
-          "iqr": 131089.0,
-          "units_per_day": 1.3,
-          "trend": "flat",
-          "volatility": 8.4,
-          "sample_size": 52,
-          "min_buyout": 3940000.0,
-          "buy_max_unit": 3281818.0
+          "buy_max_unit": 3283782.0
         }
       },
       "active_lots": [
@@ -3071,14 +3058,6 @@
           "start_price": 0,
           "segment_key": "q0:p0",
           "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 3940000,
-          "unit_buyout": 3940000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "default",
-          "segment_label": "Стандарт"
         },
         {
           "buyout_price": 3977777,
@@ -3099,14 +3078,6 @@
         {
           "buyout_price": 3999999,
           "unit_buyout": 3999999.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 4799999,
-          "unit_buyout": 4799999.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "q0:p0",
@@ -3138,6 +3109,13 @@
         }
       ],
       "recent_sales": [
+        {
+          "price": 4799999,
+          "unit_price": 4799999.0,
+          "amount": 1,
+          "sold_at": "06.12 23:10",
+          "segment_key": "q0:p0"
+        },
         {
           "price": 3890000,
           "unit_price": 3890000.0,
@@ -3480,13 +3458,6 @@
           "amount": 1,
           "sold_at": "01.12 14:27",
           "segment_key": "default"
-        },
-        {
-          "price": 4199999,
-          "unit_price": 4199999.0,
-          "amount": 1,
-          "sold_at": "30.11 21:54",
-          "segment_key": "q0:p0"
         }
       ]
     },
@@ -3496,68 +3467,65 @@
       "category": "artefact/electrophysical",
       "rank": "DEFAULT",
       "icon_path": "/icons/artefact/electrophysical/gyq5.png",
-      "total_active_lots": 256,
+      "total_active_lots": 253,
       "segments": {
+        "q2:p0": {
+          "label": "Особый (+0)",
+          "median": 326321.0,
+          "p25": 308742.0,
+          "p75": 363841.0,
+          "iqr": 55099.0,
+          "units_per_day": 10.0,
+          "trend": "flat",
+          "volatility": 7.7,
+          "sample_size": 12,
+          "min_buyout": 0.0,
+          "buy_max_unit": 266641.0
+        },
         "q0:p0": {
           "label": "Обычный (+0)",
-          "median": 40000.0,
-          "p25": 38867.0,
-          "p75": 43175.0,
-          "iqr": 4308.0,
-          "units_per_day": 33.0,
+          "median": 41999.0,
+          "p25": 40000.0,
+          "p75": 43000.0,
+          "iqr": 3000.0,
+          "units_per_day": 36.0,
           "trend": "flat",
-          "volatility": 7.5,
-          "sample_size": 41,
-          "min_buyout": 39000.0,
-          "buy_max_unit": 33567.0
+          "volatility": 4.8,
+          "sample_size": 44,
+          "min_buyout": 43000.0,
+          "buy_max_unit": 34545.0
         },
         "q1:p0": {
           "label": "Необычный (+0)",
-          "median": 105371.0,
-          "p25": 100000.0,
-          "p75": 110000.0,
-          "iqr": 10000.0,
-          "units_per_day": 41.0,
+          "median": 110000.0,
+          "p25": 100909.0,
+          "p75": 120000.0,
+          "iqr": 19091.0,
+          "units_per_day": 38.0,
           "trend": "flat",
-          "volatility": 4.4,
-          "sample_size": 51,
-          "min_buyout": 140000.0,
-          "buy_max_unit": 86364.0
+          "volatility": 9.1,
+          "sample_size": 46,
+          "min_buyout": 100000.0,
+          "buy_max_unit": 87149.0
         },
         "q1:p15": {
           "label": "Необычный (+15)",
-          "median": 648900.0,
-          "p25": 632569.0,
-          "p75": 649729.0,
-          "iqr": 17160.0,
-          "units_per_day": 7.0,
+          "median": 641546.0,
+          "p25": 604787.0,
+          "p75": 648944.0,
+          "iqr": 44157.0,
+          "units_per_day": 8.0,
           "trend": "flat",
-          "volatility": 1.4,
-          "sample_size": 7,
+          "volatility": 1.2,
+          "sample_size": 8,
           "min_buyout": 0.0,
-          "buy_max_unit": 546310.0
+          "buy_max_unit": 522316.0
         }
       },
       "active_lots": [
         {
-          "buyout_price": 39000,
-          "unit_buyout": 39000.0,
-          "amount": 1,
-          "start_price": 38888,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 40000,
-          "unit_buyout": 40000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 43700,
-          "unit_buyout": 43700.0,
+          "buyout_price": 43000,
+          "unit_buyout": 43000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "q0:p0",
@@ -3684,14 +3652,6 @@
           "segment_label": "Обычный (+0)"
         },
         {
-          "buyout_price": 48999,
-          "unit_buyout": 48999.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
           "buyout_price": 49000,
           "unit_buyout": 49000.0,
           "amount": 1,
@@ -3708,62 +3668,6 @@
           "segment_label": "Обычный (+0)"
         },
         {
-          "buyout_price": 49900,
-          "unit_buyout": 49900.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 49900,
-          "unit_buyout": 49900.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 49900,
-          "unit_buyout": 49900.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 49900,
-          "unit_buyout": 49900.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 49900,
-          "unit_buyout": 49900.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 49900,
-          "unit_buyout": 49900.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 49900,
-          "unit_buyout": 49900.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
           "buyout_price": 49999,
           "unit_buyout": 49999.0,
           "amount": 1,
@@ -3776,360 +3680,440 @@
           "unit_buyout": 49999.0,
           "amount": 1,
           "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 50000,
+          "unit_buyout": 50000.0,
+          "amount": 1,
+          "start_price": 48000,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 54999,
+          "unit_buyout": 54999.0,
+          "amount": 1,
+          "start_price": 49999,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 54999,
+          "unit_buyout": 54999.0,
+          "amount": 1,
+          "start_price": 49999,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 55000,
+          "unit_buyout": 55000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 55000,
+          "unit_buyout": 55000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 55000,
+          "unit_buyout": 55000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 84000,
+          "unit_buyout": 84000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 85000,
+          "unit_buyout": 85000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 94999,
+          "unit_buyout": 94999.0,
+          "amount": 1,
+          "start_price": 89999,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 100000,
+          "unit_buyout": 100000.0,
+          "amount": 1,
+          "start_price": 1,
           "segment_key": "q0:p0",
           "segment_label": "Обычный (+0)"
         }
       ],
       "recent_sales": [
         {
-          "price": 130000,
-          "unit_price": 130000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:53",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 121000,
-          "unit_price": 121000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 120000,
-          "unit_price": 120000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 120000,
-          "unit_price": 120000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:52",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 120000,
-          "unit_price": 120000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:49",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 120000,
-          "unit_price": 120000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:46",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 300001,
-          "unit_price": 300001.0,
-          "amount": 1,
-          "sold_at": "06.12 22:45",
-          "segment_key": "q1:p10"
-        },
-        {
-          "price": 120000,
-          "unit_price": 120000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:33",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 2600000,
-          "unit_price": 2600000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:31",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 1190000,
-          "unit_price": 1190000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:29",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 2550000,
-          "unit_price": 2550000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:27",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 110000,
-          "unit_price": 110000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:25",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 1149000,
-          "unit_price": 1149000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:23",
-          "segment_key": "q3:p0"
-        },
-        {
-          "price": 900000,
-          "unit_price": 900000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:23",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 900000,
-          "unit_price": 900000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:23",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 900000,
-          "unit_price": 900000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:23",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 109000,
-          "unit_price": 109000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:22",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 108999,
-          "unit_price": 108999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:22",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 107699,
-          "unit_price": 107699.0,
-          "amount": 1,
-          "sold_at": "06.12 22:22",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 107777,
-          "unit_price": 107777.0,
-          "amount": 1,
-          "sold_at": "06.12 22:20",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 102222,
-          "unit_price": 102222.0,
-          "amount": 1,
-          "sold_at": "06.12 22:20",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 10000000,
-          "unit_price": 10000000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:19",
-          "segment_key": "q4:p15"
-        },
-        {
-          "price": 90000,
-          "unit_price": 90000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:59",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 100000,
-          "unit_price": 100000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:56",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 99999,
-          "unit_price": 99999.0,
-          "amount": 1,
-          "sold_at": "06.12 21:53",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 99999,
-          "unit_price": 99999.0,
-          "amount": 1,
-          "sold_at": "06.12 21:53",
-          "segment_key": "q1:p0"
-        },
-        {
           "price": 275000,
           "unit_price": 275000.0,
           "amount": 1,
-          "sold_at": "06.12 21:53",
+          "sold_at": "07.12 04:04",
           "segment_key": "q1:p5"
         },
         {
-          "price": 10000000,
-          "unit_price": 10000000.0,
+          "price": 273625,
+          "unit_price": 273625.0,
           "amount": 1,
-          "sold_at": "06.12 21:51",
-          "segment_key": "q4:p15"
+          "sold_at": "07.12 04:04",
+          "segment_key": "q1:p5"
         },
         {
-          "price": 2700000,
-          "unit_price": 2700000.0,
+          "price": 228000,
+          "unit_price": 228000.0,
           "amount": 1,
-          "sold_at": "06.12 21:49",
-          "segment_key": "q3:p15"
+          "sold_at": "07.12 03:48",
+          "segment_key": "q1:p5"
         },
         {
-          "price": 1100000,
-          "unit_price": 1100000.0,
+          "price": 43600,
+          "unit_price": 43600.0,
           "amount": 1,
-          "sold_at": "06.12 21:43",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 1099000,
-          "unit_price": 1099000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:43",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 322000,
-          "unit_price": 322000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:39",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 95000,
-          "unit_price": 95000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:38",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 42000,
-          "unit_price": 42000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:35",
+          "sold_at": "07.12 03:47",
           "segment_key": "q0:p0"
-        },
-        {
-          "price": 2555555,
-          "unit_price": 2555555.0,
-          "amount": 1,
-          "sold_at": "06.12 21:35",
-          "segment_key": "q3:p15"
         },
         {
           "price": 40000,
           "unit_price": 40000.0,
           "amount": 1,
-          "sold_at": "06.12 21:35",
+          "sold_at": "07.12 03:47",
           "segment_key": "q0:p0"
         },
         {
-          "price": 750000,
-          "unit_price": 750000.0,
+          "price": 43000,
+          "unit_price": 43000.0,
           "amount": 1,
-          "sold_at": "06.12 21:32",
-          "segment_key": "q2:p10"
+          "sold_at": "07.12 03:34",
+          "segment_key": "q0:p0"
         },
         {
-          "price": 650000,
-          "unit_price": 650000.0,
+          "price": 42000,
+          "unit_price": 42000.0,
           "amount": 1,
-          "sold_at": "06.12 21:32",
-          "segment_key": "q1:p15"
+          "sold_at": "07.12 03:34",
+          "segment_key": "q0:p0"
         },
         {
-          "price": 1297000,
-          "unit_price": 1297000.0,
+          "price": 1250000,
+          "unit_price": 1250000.0,
           "amount": 1,
-          "sold_at": "06.12 21:30",
+          "sold_at": "07.12 03:27",
           "segment_key": "q2:p15"
         },
         {
-          "price": 38000,
-          "unit_price": 38000.0,
+          "price": 1294999,
+          "unit_price": 1294999.0,
           "amount": 1,
-          "sold_at": "06.12 21:30",
-          "segment_key": "q0:p0"
+          "sold_at": "07.12 03:27",
+          "segment_key": "q2:p15"
         },
         {
-          "price": 648900,
-          "unit_price": 648900.0,
+          "price": 1249999,
+          "unit_price": 1249999.0,
           "amount": 1,
-          "sold_at": "06.12 21:30",
-          "segment_key": "q1:p15"
+          "sold_at": "07.12 03:26",
+          "segment_key": "q2:p15"
         },
         {
-          "price": 37000,
-          "unit_price": 37000.0,
+          "price": 1250000,
+          "unit_price": 1250000.0,
           "amount": 1,
-          "sold_at": "06.12 21:18",
-          "segment_key": "q0:p0"
+          "sold_at": "07.12 03:26",
+          "segment_key": "q2:p15"
         },
         {
-          "price": 648990,
-          "unit_price": 648990.0,
+          "price": 1249999,
+          "unit_price": 1249999.0,
           "amount": 1,
-          "sold_at": "06.12 21:18",
-          "segment_key": "q1:p15"
+          "sold_at": "07.12 03:26",
+          "segment_key": "q2:p15"
         },
         {
-          "price": 1100000,
-          "unit_price": 1100000.0,
+          "price": 110000,
+          "unit_price": 110000.0,
           "amount": 1,
-          "sold_at": "06.12 21:15",
-          "segment_key": "q3:p0"
-        },
-        {
-          "price": 2500000,
-          "unit_price": 2500000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:13",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 89999,
-          "unit_price": 89999.0,
-          "amount": 1,
-          "sold_at": "06.12 21:11",
+          "sold_at": "07.12 03:25",
           "segment_key": "q1:p0"
         },
         {
-          "price": 1051000,
-          "unit_price": 1051000.0,
+          "price": 270000,
+          "unit_price": 270000.0,
           "amount": 1,
-          "sold_at": "06.12 21:07",
+          "sold_at": "07.12 03:25",
+          "segment_key": "q1:p5"
+        },
+        {
+          "price": 1050000,
+          "unit_price": 1050000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:22",
           "segment_key": "q3:p0"
         },
         {
-          "price": 10000000,
-          "unit_price": 10000000.0,
+          "price": 250000,
+          "unit_price": 250000.0,
           "amount": 1,
-          "sold_at": "06.12 21:07",
-          "segment_key": "q4:p15"
+          "sold_at": "07.12 03:21",
+          "segment_key": "q2:p0"
+        },
+        {
+          "price": 450000,
+          "unit_price": 450000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:12",
+          "segment_key": "q1:p13"
+        },
+        {
+          "price": 2800000,
+          "unit_price": 2800000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:49",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 169999,
+          "unit_price": 169999.0,
+          "amount": 1,
+          "sold_at": "07.12 02:44",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:36",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:35",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 2849999,
+          "unit_price": 2849999.0,
+          "amount": 1,
+          "sold_at": "07.12 02:12",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 41999,
+          "unit_price": 41999.0,
+          "amount": 1,
+          "sold_at": "07.12 02:03",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:03",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 169999,
+          "unit_price": 169999.0,
+          "amount": 1,
+          "sold_at": "07.12 01:05",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 169999,
+          "unit_price": 169999.0,
+          "amount": 1,
+          "sold_at": "07.12 01:04",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 166666,
+          "unit_price": 166666.0,
+          "amount": 1,
+          "sold_at": "07.12 01:04",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 239999,
+          "unit_price": 239999.0,
+          "amount": 1,
+          "sold_at": "07.12 00:57",
+          "segment_key": "q2:p0"
+        },
+        {
+          "price": 1200000,
+          "unit_price": 1200000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:52",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 43000,
+          "unit_price": 43000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:50",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 9000000,
+          "unit_price": 9000000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:44",
+          "segment_key": "q4:p0"
+        },
+        {
+          "price": 643000,
+          "unit_price": 643000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:42",
+          "segment_key": "q1:p15"
+        },
+        {
+          "price": 1149999,
+          "unit_price": 1149999.0,
+          "amount": 1,
+          "sold_at": "07.12 00:36",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 1000000,
+          "unit_price": 1000000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:36",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 1000000,
+          "unit_price": 1000000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:36",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:25",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 165000,
+          "unit_price": 165000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:25",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 160000,
+          "unit_price": 160000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:25",
+          "segment_key": "q1:p0"
         },
         {
           "price": 9999999,
           "unit_price": 9999999.0,
           "amount": 1,
-          "sold_at": "06.12 21:07",
+          "sold_at": "07.12 00:08",
           "segment_key": "q4:p15"
         },
         {
-          "price": 90000,
-          "unit_price": 90000.0,
+          "price": 580000,
+          "unit_price": 580000.0,
           "amount": 1,
-          "sold_at": "06.12 21:07",
+          "sold_at": "07.12 00:05",
+          "segment_key": "q1:p15"
+        },
+        {
+          "price": 1000000,
+          "unit_price": 1000000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:04",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 40000,
+          "unit_price": 40000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:02",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 300000,
+          "unit_price": 300000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:02",
+          "segment_key": "q2:p0"
+        },
+        {
+          "price": 2700000,
+          "unit_price": 2700000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:52",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 1099999,
+          "unit_price": 1099999.0,
+          "amount": 1,
+          "sold_at": "06.12 23:35",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 180000,
+          "unit_price": 180000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:21",
           "segment_key": "q1:p0"
+        },
+        {
+          "price": 170000,
+          "unit_price": 170000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:16",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 140000,
+          "unit_price": 140000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:16",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 140000,
+          "unit_price": 140000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:16",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 1298888,
+          "unit_price": 1298888.0,
+          "amount": 1,
+          "sold_at": "06.12 23:13",
+          "segment_key": "q2:p15"
         }
       ]
     },
@@ -4144,65 +4128,70 @@
         "q3:p0": {
           "label": "Редкий (+0)",
           "median": 1200000.0,
-          "p25": 1151216.0,
+          "p25": 1175552.0,
           "p75": 1200000.0,
-          "iqr": 48784.0,
-          "units_per_day": 30.0,
+          "iqr": 24448.0,
+          "units_per_day": 33.0,
           "trend": "flat",
           "volatility": 0.0,
-          "sample_size": 36,
+          "sample_size": 41,
           "min_buyout": 0.0,
-          "buy_max_unit": 994232.0
+          "buy_max_unit": 1015249.0
         },
         "q0:p0": {
           "label": "Обычный (+0)",
           "median": 42999.0,
-          "p25": 40000.0,
+          "p25": 41007.0,
           "p75": 43000.0,
-          "iqr": 3000.0,
-          "units_per_day": 9.0,
+          "iqr": 1992.0,
+          "units_per_day": 8.0,
           "trend": "flat",
           "volatility": 0.0,
-          "sample_size": 11,
+          "sample_size": 10,
           "min_buyout": 43000.0,
-          "buy_max_unit": 34545.0
+          "buy_max_unit": 35416.0
         },
         "q1:p0": {
           "label": "Необычный (+0)",
-          "median": 69999.0,
-          "p25": 64835.0,
-          "p75": 71649.0,
-          "iqr": 6814.0,
-          "units_per_day": 13.0,
+          "median": 73249.0,
+          "p25": 69999.0,
+          "p75": 79095.0,
+          "iqr": 9096.0,
+          "units_per_day": 14.0,
           "trend": "flat",
-          "volatility": 7.1,
-          "sample_size": 15,
-          "min_buyout": 79999.0,
-          "buy_max_unit": 55993.0
+          "volatility": 6.2,
+          "sample_size": 16,
+          "min_buyout": 75000.0,
+          "buy_max_unit": 60454.0
         },
         "q2:p0": {
           "label": "Особый (+0)",
-          "median": 159775.0,
+          "median": 160000.0,
           "p25": 150000.0,
-          "p75": 173519.0,
-          "iqr": 23519.0,
-          "units_per_day": 32.0,
+          "p75": 174495.0,
+          "iqr": 24495.0,
+          "units_per_day": 33.0,
           "trend": "flat",
-          "volatility": 6.1,
-          "sample_size": 38,
-          "min_buyout": 185000.0,
+          "volatility": 6.2,
+          "sample_size": 39,
+          "min_buyout": 175000.0,
           "buy_max_unit": 129545.0
+        },
+        "q1:p15": {
+          "label": "Необычный (+15)",
+          "median": 320000.0,
+          "p25": 310209.0,
+          "p75": 339429.0,
+          "iqr": 29220.0,
+          "units_per_day": 8.0,
+          "trend": "flat",
+          "volatility": 4.7,
+          "sample_size": 8,
+          "min_buyout": 300000.0,
+          "buy_max_unit": 267908.0
         }
       },
       "active_lots": [
-        {
-          "buyout_price": 43000,
-          "unit_buyout": 43000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
         {
           "buyout_price": 43000,
           "unit_buyout": 43000.0,
@@ -4244,30 +4233,6 @@
           "segment_label": "Обычный (+0)"
         },
         {
-          "buyout_price": 48000,
-          "unit_buyout": 48000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 49000,
-          "unit_buyout": 49000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 49991,
-          "unit_buyout": 49991.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
           "buyout_price": 50000,
           "unit_buyout": 50000.0,
           "amount": 1,
@@ -4300,22 +4265,6 @@
           "segment_label": "Обычный (+0)"
         },
         {
-          "buyout_price": 50000,
-          "unit_buyout": 50000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 50000,
-          "unit_buyout": 50000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
           "buyout_price": 55000,
           "unit_buyout": 55000.0,
           "amount": 1,
@@ -4324,8 +4273,8 @@
           "segment_label": "Обычный (+0)"
         },
         {
-          "buyout_price": 79999,
-          "unit_buyout": 79999.0,
+          "buyout_price": 75000,
+          "unit_buyout": 75000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "q1:p0",
@@ -4340,8 +4289,24 @@
           "segment_label": "Необычный (+0)"
         },
         {
-          "buyout_price": 85000,
-          "unit_buyout": 85000.0,
+          "buyout_price": 82000,
+          "unit_buyout": 82000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q1:p0",
+          "segment_label": "Необычный (+0)"
+        },
+        {
+          "buyout_price": 84000,
+          "unit_buyout": 84000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q1:p0",
+          "segment_label": "Необычный (+0)"
+        },
+        {
+          "buyout_price": 84999,
+          "unit_buyout": 84999.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "q1:p0",
@@ -4388,12 +4353,36 @@
           "segment_label": "Необычный (+0)"
         },
         {
+          "buyout_price": 95000,
+          "unit_buyout": 95000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
           "buyout_price": 150000,
           "unit_buyout": 150000.0,
           "amount": 1,
           "start_price": 100000,
           "segment_key": "q1:p0",
           "segment_label": "Необычный (+0)"
+        },
+        {
+          "buyout_price": 175000,
+          "unit_buyout": 175000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q2:p0",
+          "segment_label": "Особый (+0)"
+        },
+        {
+          "buyout_price": 179999,
+          "unit_buyout": 179999.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q2:p0",
+          "segment_label": "Особый (+0)"
         },
         {
           "buyout_price": 185000,
@@ -4434,9 +4423,297 @@
           "start_price": 0,
           "segment_key": "q2:p0",
           "segment_label": "Особый (+0)"
+        },
+        {
+          "buyout_price": 189999,
+          "unit_buyout": 189999.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q2:p0",
+          "segment_label": "Особый (+0)"
         }
       ],
       "recent_sales": [
+        {
+          "price": 3000000,
+          "unit_price": 3000000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:44",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 168888,
+          "unit_price": 168888.0,
+          "amount": 1,
+          "sold_at": "07.12 03:32",
+          "segment_key": "q2:p0"
+        },
+        {
+          "price": 17200000,
+          "unit_price": 17200000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:55",
+          "segment_key": "q4:p0"
+        },
+        {
+          "price": 2600000,
+          "unit_price": 2600000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:50",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 1200000,
+          "unit_price": 1200000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:28",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 1200000,
+          "unit_price": 1200000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:28",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 17100000,
+          "unit_price": 17100000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:15",
+          "segment_key": "q4:p0"
+        },
+        {
+          "price": 19299999,
+          "unit_price": 19299999.0,
+          "amount": 1,
+          "sold_at": "07.12 02:07",
+          "segment_key": "q4:p15"
+        },
+        {
+          "price": 174000,
+          "unit_price": 174000.0,
+          "amount": 1,
+          "sold_at": "07.12 01:54",
+          "segment_key": "q2:p0"
+        },
+        {
+          "price": 168000,
+          "unit_price": 168000.0,
+          "amount": 1,
+          "sold_at": "07.12 01:54",
+          "segment_key": "q2:p0"
+        },
+        {
+          "price": 167999,
+          "unit_price": 167999.0,
+          "amount": 1,
+          "sold_at": "07.12 01:54",
+          "segment_key": "q2:p0"
+        },
+        {
+          "price": 43000,
+          "unit_price": 43000.0,
+          "amount": 1,
+          "sold_at": "07.12 01:27",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 2950000,
+          "unit_price": 2950000.0,
+          "amount": 1,
+          "sold_at": "07.12 01:09",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 77777,
+          "unit_price": 77777.0,
+          "amount": 1,
+          "sold_at": "07.12 01:08",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 1100000,
+          "unit_price": 1100000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:58",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 3000000,
+          "unit_price": 3000000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:58",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 3000000,
+          "unit_price": 3000000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:49",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 3000000,
+          "unit_price": 3000000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:49",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 1100000,
+          "unit_price": 1100000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:43",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 1350001,
+          "unit_price": 1350001.0,
+          "amount": 1,
+          "sold_at": "07.12 00:29",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 1350000,
+          "unit_price": 1350000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:29",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 1299999,
+          "unit_price": 1299999.0,
+          "amount": 1,
+          "sold_at": "07.12 00:29",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 1250000,
+          "unit_price": 1250000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:29",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 1200000,
+          "unit_price": 1200000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:29",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 1150000,
+          "unit_price": 1150000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:29",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 3177777,
+          "unit_price": 3177777.0,
+          "amount": 1,
+          "sold_at": "07.12 00:05",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 42000,
+          "unit_price": 42000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:02",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 16999999,
+          "unit_price": 16999999.0,
+          "amount": 1,
+          "sold_at": "07.12 00:01",
+          "segment_key": "q4:p0"
+        },
+        {
+          "price": 1149999,
+          "unit_price": 1149999.0,
+          "amount": 1,
+          "sold_at": "06.12 23:57",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 1050000,
+          "unit_price": 1050000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:44",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 933000,
+          "unit_price": 933000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:39",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 900000,
+          "unit_price": 900000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:32",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 85000,
+          "unit_price": 85000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:27",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 80000,
+          "unit_price": 80000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:26",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 79999,
+          "unit_price": 79999.0,
+          "amount": 1,
+          "sold_at": "06.12 23:26",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 250000,
+          "unit_price": 250000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:05",
+          "segment_key": "q1:p10"
+        },
+        {
+          "price": 900000,
+          "unit_price": 900000.0,
+          "amount": 1,
+          "sold_at": "06.12 22:59",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 890000,
+          "unit_price": 890000.0,
+          "amount": 1,
+          "sold_at": "06.12 22:59",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 899999,
+          "unit_price": 899999.0,
+          "amount": 1,
+          "sold_at": "06.12 22:55",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 320000,
+          "unit_price": 320000.0,
+          "amount": 1,
+          "sold_at": "06.12 22:54",
+          "segment_key": "q1:p15"
+        },
         {
           "price": 60000,
           "unit_price": 60000.0,
@@ -4506,286 +4783,6 @@
           "amount": 1,
           "sold_at": "06.12 22:10",
           "segment_key": "q2:p5"
-        },
-        {
-          "price": 180000,
-          "unit_price": 180000.0,
-          "amount": 1,
-          "sold_at": "06.12 22:10",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 179999,
-          "unit_price": 179999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:07",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 2999999,
-          "unit_price": 2999999.0,
-          "amount": 1,
-          "sold_at": "06.12 22:05",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 1170000,
-          "unit_price": 1170000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:46",
-          "segment_key": "q3:p0"
-        },
-        {
-          "price": 19499999,
-          "unit_price": 19499999.0,
-          "amount": 1,
-          "sold_at": "06.12 21:42",
-          "segment_key": "q4:p15"
-        },
-        {
-          "price": 3050001,
-          "unit_price": 3050001.0,
-          "amount": 1,
-          "sold_at": "06.12 21:41",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 3099999,
-          "unit_price": 3099999.0,
-          "amount": 1,
-          "sold_at": "06.12 21:32",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 199999,
-          "unit_price": 199999.0,
-          "amount": 1,
-          "sold_at": "06.12 21:27",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 3099888,
-          "unit_price": 3099888.0,
-          "amount": 1,
-          "sold_at": "06.12 21:27",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 42999,
-          "unit_price": 42999.0,
-          "amount": 1,
-          "sold_at": "06.12 21:19",
-          "segment_key": "q0:p0"
-        },
-        {
-          "price": 3499999,
-          "unit_price": 3499999.0,
-          "amount": 1,
-          "sold_at": "06.12 21:16",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 900000,
-          "unit_price": 900000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:16",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 77777,
-          "unit_price": 77777.0,
-          "amount": 1,
-          "sold_at": "06.12 21:15",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 3099888,
-          "unit_price": 3099888.0,
-          "amount": 1,
-          "sold_at": "06.12 21:13",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 75000,
-          "unit_price": 75000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:56",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 70000,
-          "unit_price": 70000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:55",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 350000,
-          "unit_price": 350000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:55",
-          "segment_key": "q1:p15"
-        },
-        {
-          "price": 189989,
-          "unit_price": 189989.0,
-          "amount": 1,
-          "sold_at": "06.12 20:54",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 69000,
-          "unit_price": 69000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:54",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 3000000,
-          "unit_price": 3000000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:53",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 189000,
-          "unit_price": 189000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:53",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 164999,
-          "unit_price": 164999.0,
-          "amount": 1,
-          "sold_at": "06.12 20:50",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 160000,
-          "unit_price": 160000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:50",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 159499,
-          "unit_price": 159499.0,
-          "amount": 1,
-          "sold_at": "06.12 20:50",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 159499,
-          "unit_price": 159499.0,
-          "amount": 1,
-          "sold_at": "06.12 20:50",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 159000,
-          "unit_price": 159000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:50",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 150000,
-          "unit_price": 150000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:50",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 144444,
-          "unit_price": 144444.0,
-          "amount": 1,
-          "sold_at": "06.12 20:50",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 330000,
-          "unit_price": 330000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:42",
-          "segment_key": "q1:p15"
-        },
-        {
-          "price": 3099999,
-          "unit_price": 3099999.0,
-          "amount": 1,
-          "sold_at": "06.12 20:41",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 2950000,
-          "unit_price": 2950000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:40",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 549000,
-          "unit_price": 549000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:35",
-          "segment_key": "q2:p10"
-        },
-        {
-          "price": 39000,
-          "unit_price": 39000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:31",
-          "segment_key": "q0:p0"
-        },
-        {
-          "price": 38999,
-          "unit_price": 38999.0,
-          "amount": 1,
-          "sold_at": "06.12 20:30",
-          "segment_key": "q0:p0"
-        },
-        {
-          "price": 22000000,
-          "unit_price": 22000000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:29",
-          "segment_key": "q4:p15"
-        },
-        {
-          "price": 40000,
-          "unit_price": 40000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:22",
-          "segment_key": "q0:p0"
-        },
-        {
-          "price": 19600000,
-          "unit_price": 19600000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:22",
-          "segment_key": "q4:p15"
-        },
-        {
-          "price": 2700000,
-          "unit_price": 2700000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:21",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 400000,
-          "unit_price": 400000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:21",
-          "segment_key": "q2:p10"
-        },
-        {
-          "price": 800000,
-          "unit_price": 800000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:14",
-          "segment_key": "q2:p10"
         }
       ]
     },
@@ -4795,7 +4792,7 @@
       "category": "artefact/thermal",
       "rank": "DEFAULT",
       "icon_path": "/icons/artefact/thermal/qoq6.png",
-      "total_active_lots": 250,
+      "total_active_lots": 248,
       "segments": {
         "q2:p5": {
           "label": "Особый (+5)",
@@ -4812,37 +4809,101 @@
         },
         "q0:p0": {
           "label": "Обычный (+0)",
-          "median": 52541.0,
+          "median": 50000.0,
           "p25": 50000.0,
           "p75": 54555.0,
           "iqr": 4555.0,
-          "units_per_day": 22.0,
+          "units_per_day": 19.0,
           "trend": "flat",
-          "volatility": 4.7,
-          "sample_size": 26,
-          "min_buyout": 49999.0,
+          "volatility": 2.0,
+          "sample_size": 23,
+          "min_buyout": 49000.0,
           "buy_max_unit": 43182.0
         },
         "q1:p0": {
           "label": "Необычный (+0)",
           "median": 85000.0,
-          "p25": 85000.0,
-          "p75": 86879.0,
-          "iqr": 1879.0,
-          "units_per_day": 25.0,
+          "p25": 82287.0,
+          "p75": 86000.0,
+          "iqr": 3713.0,
+          "units_per_day": 24.0,
           "trend": "flat",
-          "volatility": 1.2,
-          "sample_size": 31,
-          "min_buyout": 84000.0,
-          "buy_max_unit": 73409.0
+          "volatility": 1.8,
+          "sample_size": 28,
+          "min_buyout": 83000.0,
+          "buy_max_unit": 71066.0
         }
       },
       "active_lots": [
+        {
+          "buyout_price": 49000,
+          "unit_buyout": 49000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 49000,
+          "unit_buyout": 49000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
         {
           "buyout_price": 49999,
           "unit_buyout": 49999.0,
           "amount": 1,
           "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 50000,
+          "unit_buyout": 50000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 52000,
+          "unit_buyout": 52000.0,
+          "amount": 1,
+          "start_price": 36000,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 52000,
+          "unit_buyout": 52000.0,
+          "amount": 1,
+          "start_price": 36000,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 52000,
+          "unit_buyout": 52000.0,
+          "amount": 1,
+          "start_price": 36000,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 54000,
+          "unit_buyout": 54000.0,
+          "amount": 1,
+          "start_price": 36000,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 54000,
+          "unit_buyout": 54000.0,
+          "amount": 1,
+          "start_price": 36000,
           "segment_key": "q0:p0",
           "segment_label": "Обычный (+0)"
         },
@@ -4938,7 +4999,15 @@
           "buyout_price": 56000,
           "unit_buyout": 56000.0,
           "amount": 1,
-          "start_price": 0,
+          "start_price": 35000,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 56000,
+          "unit_buyout": 56000.0,
+          "amount": 1,
+          "start_price": 35000,
           "segment_key": "q0:p0",
           "segment_label": "Обычный (+0)"
         },
@@ -5005,81 +5074,233 @@
           "start_price": 0,
           "segment_key": "q0:p0",
           "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 59000,
-          "unit_buyout": 59000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 60000,
-          "unit_buyout": 60000.0,
-          "amount": 1,
-          "start_price": 59999,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 60000,
-          "unit_buyout": 60000.0,
-          "amount": 1,
-          "start_price": 59999,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 60000,
-          "unit_buyout": 60000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 60000,
-          "unit_buyout": 60000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 60000,
-          "unit_buyout": 60000.0,
-          "amount": 1,
-          "start_price": 59999,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 61999,
-          "unit_buyout": 61999.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 61999,
-          "unit_buyout": 61999.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 65000,
-          "unit_buyout": 65000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
         }
       ],
       "recent_sales": [
+        {
+          "price": 85000,
+          "unit_price": 85000.0,
+          "amount": 1,
+          "sold_at": "07.12 04:00",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 82000,
+          "unit_price": 82000.0,
+          "amount": 1,
+          "sold_at": "07.12 04:00",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 780000,
+          "unit_price": 780000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:58",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 2450001,
+          "unit_price": 2450001.0,
+          "amount": 1,
+          "sold_at": "07.12 03:55",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 82000,
+          "unit_price": 82000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:53",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 2450001,
+          "unit_price": 2450001.0,
+          "amount": 1,
+          "sold_at": "07.12 03:41",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 2400000,
+          "unit_price": 2400000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:41",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 56000,
+          "unit_price": 56000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:37",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 49000,
+          "unit_price": 49000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:37",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 48000,
+          "unit_price": 48000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:37",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 149999,
+          "unit_price": 149999.0,
+          "amount": 1,
+          "sold_at": "07.12 02:27",
+          "segment_key": "q2:p0"
+        },
+        {
+          "price": 499999,
+          "unit_price": 499999.0,
+          "amount": 1,
+          "sold_at": "07.12 02:19",
+          "segment_key": "q2:p10"
+        },
+        {
+          "price": 14939999,
+          "unit_price": 14939999.0,
+          "amount": 1,
+          "sold_at": "07.12 02:08",
+          "segment_key": "q4:p15"
+        },
+        {
+          "price": 800000,
+          "unit_price": 800000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:03",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 2400000,
+          "unit_price": 2400000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:02",
+          "segment_key": "q3:p14"
+        },
+        {
+          "price": 2400000,
+          "unit_price": 2400000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:02",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 500000,
+          "unit_price": 500000.0,
+          "amount": 1,
+          "sold_at": "07.12 01:46",
+          "segment_key": "q2:p10"
+        },
+        {
+          "price": 425000,
+          "unit_price": 425000.0,
+          "amount": 1,
+          "sold_at": "07.12 01:00",
+          "segment_key": "q2:p7"
+        },
+        {
+          "price": 420000,
+          "unit_price": 420000.0,
+          "amount": 1,
+          "sold_at": "07.12 01:00",
+          "segment_key": "q2:p7"
+        },
+        {
+          "price": 900000,
+          "unit_price": 900000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:42",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 2400000,
+          "unit_price": 2400000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:33",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 140000,
+          "unit_price": 140000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:32",
+          "segment_key": "q2:p0"
+        },
+        {
+          "price": 2300000,
+          "unit_price": 2300000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:01",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 2500000,
+          "unit_price": 2500000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:00",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 900000,
+          "unit_price": 900000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:00",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 130000,
+          "unit_price": 130000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:51",
+          "segment_key": "q1:p3"
+        },
+        {
+          "price": 48000,
+          "unit_price": 48000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:42",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 79000,
+          "unit_price": 79000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:24",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 510000,
+          "unit_price": 510000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:16",
+          "segment_key": "q2:p10"
+        },
+        {
+          "price": 477777,
+          "unit_price": 477777.0,
+          "amount": 1,
+          "sold_at": "06.12 23:15",
+          "segment_key": "q2:p10"
+        },
+        {
+          "price": 477777,
+          "unit_price": 477777.0,
+          "amount": 1,
+          "sold_at": "06.12 23:14",
+          "segment_key": "q2:p10"
+        },
+        {
+          "price": 2450001,
+          "unit_price": 2450001.0,
+          "amount": 1,
+          "sold_at": "06.12 22:57",
+          "segment_key": "q3:p15"
+        },
         {
           "price": 2400000,
           "unit_price": 2400000.0,
@@ -5205,230 +5426,6 @@
           "amount": 1,
           "sold_at": "06.12 21:18",
           "segment_key": "q3:p15"
-        },
-        {
-          "price": 2450000,
-          "unit_price": 2450000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:18",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 1067000,
-          "unit_price": 1067000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:18",
-          "segment_key": "q3:p8"
-        },
-        {
-          "price": 2500000,
-          "unit_price": 2500000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:17",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 2400000,
-          "unit_price": 2400000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:17",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 2350000,
-          "unit_price": 2350000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:16",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 959000,
-          "unit_price": 959000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:15",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 2350000,
-          "unit_price": 2350000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:15",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 2100000,
-          "unit_price": 2100000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:04",
-          "segment_key": "q3:p13"
-        },
-        {
-          "price": 415000,
-          "unit_price": 415000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:03",
-          "segment_key": "q2:p10"
-        },
-        {
-          "price": 414000,
-          "unit_price": 414000.0,
-          "amount": 1,
-          "sold_at": "06.12 21:03",
-          "segment_key": "q2:p10"
-        },
-        {
-          "price": 49999,
-          "unit_price": 49999.0,
-          "amount": 1,
-          "sold_at": "06.12 21:00",
-          "segment_key": "q0:p0"
-        },
-        {
-          "price": 295000,
-          "unit_price": 295000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:54",
-          "segment_key": "q1:p10"
-        },
-        {
-          "price": 444444,
-          "unit_price": 444444.0,
-          "amount": 1,
-          "sold_at": "06.12 20:53",
-          "segment_key": "q1:p12"
-        },
-        {
-          "price": 300000,
-          "unit_price": 300000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:52",
-          "segment_key": "q1:p12"
-        },
-        {
-          "price": 130000,
-          "unit_price": 130000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:51",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 790000,
-          "unit_price": 790000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:50",
-          "segment_key": "q3:p0"
-        },
-        {
-          "price": 360000,
-          "unit_price": 360000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:49",
-          "segment_key": "q2:p10"
-        },
-        {
-          "price": 2400000,
-          "unit_price": 2400000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:47",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 130000,
-          "unit_price": 130000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:47",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 800000,
-          "unit_price": 800000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:44",
-          "segment_key": "q3:p0"
-        },
-        {
-          "price": 80000,
-          "unit_price": 80000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:43",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 80000,
-          "unit_price": 80000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:41",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 80000,
-          "unit_price": 80000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:41",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 53000,
-          "unit_price": 53000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:41",
-          "segment_key": "q0:p0"
-        },
-        {
-          "price": 800000,
-          "unit_price": 800000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:40",
-          "segment_key": "q3:p0"
-        },
-        {
-          "price": 800000,
-          "unit_price": 800000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:38",
-          "segment_key": "q3:p0"
-        },
-        {
-          "price": 800000,
-          "unit_price": 800000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:38",
-          "segment_key": "q3:p0"
-        },
-        {
-          "price": 798999,
-          "unit_price": 798999.0,
-          "amount": 1,
-          "sold_at": "06.12 20:38",
-          "segment_key": "q3:p0"
-        },
-        {
-          "price": 799999,
-          "unit_price": 799999.0,
-          "amount": 1,
-          "sold_at": "06.12 20:38",
-          "segment_key": "q3:p0"
-        },
-        {
-          "price": 799999,
-          "unit_price": 799999.0,
-          "amount": 1,
-          "sold_at": "06.12 20:38",
-          "segment_key": "q3:p0"
-        },
-        {
-          "price": 2400000,
-          "unit_price": 2400000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:38",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 799000,
-          "unit_price": 799000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:37",
-          "segment_key": "q3:p0"
         }
       ]
     },
@@ -5438,20 +5435,20 @@
       "category": "artefact/electrophysical",
       "rank": "DEFAULT",
       "icon_path": "/icons/artefact/electrophysical/wg53.png",
-      "total_active_lots": 140,
+      "total_active_lots": 135,
       "segments": {
         "q0:p0": {
           "label": "Обычный (+0)",
-          "median": 206067.0,
-          "p25": 200000.0,
-          "p75": 218914.0,
-          "iqr": 18914.0,
-          "units_per_day": 33.0,
+          "median": 200000.0,
+          "p25": 199002.0,
+          "p75": 218000.0,
+          "iqr": 18998.0,
+          "units_per_day": 34.0,
           "trend": "flat",
-          "volatility": 4.3,
-          "sample_size": 39,
-          "min_buyout": 199999.0,
-          "buy_max_unit": 172727.0
+          "volatility": 4.5,
+          "sample_size": 42,
+          "min_buyout": 180000.0,
+          "buy_max_unit": 171865.0
         },
         "q0:p4": {
           "label": "Обычный (+4)",
@@ -5463,7 +5460,7 @@
           "trend": "flat",
           "volatility": 0,
           "sample_size": 0,
-          "min_buyout": 300000.0,
+          "min_buyout": 280000.0,
           "buy_max_unit": 0
         },
         "q0:p5": {
@@ -5481,32 +5478,43 @@
         },
         "q1:p0": {
           "label": "Необычный (+0)",
-          "median": 369479.0,
-          "p25": 350000.0,
-          "p75": 380000.0,
-          "iqr": 30000.0,
-          "units_per_day": 42.0,
+          "median": 360000.0,
+          "p25": 349999.0,
+          "p75": 379999.0,
+          "iqr": 29999.0,
+          "units_per_day": 40.0,
           "trend": "flat",
-          "volatility": 2.9,
-          "sample_size": 52,
-          "min_buyout": 379999.0,
-          "buy_max_unit": 302273.0
-        },
-        "q1:p1": {
-          "label": "Необычный (+1)",
-          "median": 0,
-          "p25": 0,
-          "p75": 0,
-          "iqr": 0,
-          "units_per_day": 0,
-          "trend": "flat",
-          "volatility": 0,
-          "sample_size": 1,
-          "min_buyout": 390000.0,
-          "buy_max_unit": 0
+          "volatility": 3.8,
+          "sample_size": 48,
+          "min_buyout": 370000.0,
+          "buy_max_unit": 302272.0
         }
       },
       "active_lots": [
+        {
+          "buyout_price": 180000,
+          "unit_buyout": 180000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 190000,
+          "unit_buyout": 190000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 198000,
+          "unit_buyout": 198000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
         {
           "buyout_price": 199999,
           "unit_buyout": 199999.0,
@@ -5516,10 +5524,10 @@
           "segment_label": "Обычный (+0)"
         },
         {
-          "buyout_price": 210000,
-          "unit_buyout": 210000.0,
+          "buyout_price": 200000,
+          "unit_buyout": 200000.0,
           "amount": 1,
-          "start_price": 0,
+          "start_price": 170000,
           "segment_key": "q0:p0",
           "segment_label": "Обычный (+0)"
         },
@@ -5556,14 +5564,6 @@
           "segment_label": "Обычный (+0)"
         },
         {
-          "buyout_price": 220000,
-          "unit_buyout": 220000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
           "buyout_price": 230000,
           "unit_buyout": 230000.0,
           "amount": 1,
@@ -5574,22 +5574,6 @@
         {
           "buyout_price": 234994,
           "unit_buyout": 234994.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 234999,
-          "unit_buyout": 234999.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p0",
-          "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 235000,
-          "unit_buyout": 235000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "q0:p0",
@@ -5644,12 +5628,28 @@
           "segment_label": "Обычный (+0)"
         },
         {
+          "buyout_price": 280000,
+          "unit_buyout": 280000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q0:p4",
+          "segment_label": "Обычный (+4)"
+        },
+        {
           "buyout_price": 290000,
           "unit_buyout": 290000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "q0:p0",
           "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 290000,
+          "unit_buyout": 290000.0,
+          "amount": 1,
+          "start_price": 0,
+          "segment_key": "q0:p4",
+          "segment_label": "Обычный (+4)"
         },
         {
           "buyout_price": 299999,
@@ -5700,14 +5700,6 @@
           "segment_label": "Обычный (+0)"
         },
         {
-          "buyout_price": 300000,
-          "unit_buyout": 300000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q0:p4",
-          "segment_label": "Обычный (+4)"
-        },
-        {
           "buyout_price": 308887,
           "unit_buyout": 308887.0,
           "amount": 1,
@@ -5732,16 +5724,8 @@
           "segment_label": "Обычный (+5)"
         },
         {
-          "buyout_price": 379999,
-          "unit_buyout": 379999.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q1:p0",
-          "segment_label": "Необычный (+0)"
-        },
-        {
-          "buyout_price": 380000,
-          "unit_buyout": 380000.0,
+          "buyout_price": 370000,
+          "unit_buyout": 370000.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "q1:p0",
@@ -5749,6 +5733,216 @@
         }
       ],
       "recent_sales": [
+        {
+          "price": 1700000,
+          "unit_price": 1700000.0,
+          "amount": 1,
+          "sold_at": "07.12 04:04",
+          "segment_key": "q1:p10"
+        },
+        {
+          "price": 175000,
+          "unit_price": 175000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:57",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 2400000,
+          "unit_price": 2400000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:54",
+          "segment_key": "q2:p0"
+        },
+        {
+          "price": 2650000,
+          "unit_price": 2650000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:49",
+          "segment_key": "q2:p5"
+        },
+        {
+          "price": 189999,
+          "unit_price": 189999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:26",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 349999,
+          "unit_price": 349999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:26",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 13799228,
+          "unit_price": 13799228.0,
+          "amount": 1,
+          "sold_at": "07.12 02:52",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 1600000,
+          "unit_price": 1600000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:42",
+          "segment_key": "q1:p10"
+        },
+        {
+          "price": 170000,
+          "unit_price": 170000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:36",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 4290000,
+          "unit_price": 4290000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:06",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 10200000,
+          "unit_price": 10200000.0,
+          "amount": 1,
+          "sold_at": "07.12 01:46",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 13700000,
+          "unit_price": 13700000.0,
+          "amount": 1,
+          "sold_at": "07.12 01:40",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 4200000,
+          "unit_price": 4200000.0,
+          "amount": 1,
+          "sold_at": "07.12 01:15",
+          "segment_key": "q2:p15"
+        },
+        {
+          "price": 55999999,
+          "unit_price": 55999999.0,
+          "amount": 1,
+          "sold_at": "07.12 01:09",
+          "segment_key": "q4:p0"
+        },
+        {
+          "price": 350000,
+          "unit_price": 350000.0,
+          "amount": 1,
+          "sold_at": "07.12 01:07",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 10100000,
+          "unit_price": 10100000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:39",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 195000,
+          "unit_price": 195000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:28",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 299999,
+          "unit_price": 299999.0,
+          "amount": 1,
+          "sold_at": "07.12 00:23",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 390000,
+          "unit_price": 390000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:12",
+          "segment_key": "q1:p1"
+        },
+        {
+          "price": 335555,
+          "unit_price": 335555.0,
+          "amount": 1,
+          "sold_at": "07.12 00:11",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 320000,
+          "unit_price": 320000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:09",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 2499999,
+          "unit_price": 2499999.0,
+          "amount": 1,
+          "sold_at": "07.12 00:06",
+          "segment_key": "q2:p0"
+        },
+        {
+          "price": 2166666,
+          "unit_price": 2166666.0,
+          "amount": 1,
+          "sold_at": "06.12 23:58",
+          "segment_key": "q1:p15"
+        },
+        {
+          "price": 2400001,
+          "unit_price": 2400001.0,
+          "amount": 1,
+          "sold_at": "06.12 23:57",
+          "segment_key": "q2:p0"
+        },
+        {
+          "price": 13299999,
+          "unit_price": 13299999.0,
+          "amount": 1,
+          "sold_at": "06.12 23:41",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 2795050,
+          "unit_price": 2795050.0,
+          "amount": 1,
+          "sold_at": "06.12 23:26",
+          "segment_key": "q2:p5"
+        },
+        {
+          "price": 2200000,
+          "unit_price": 2200000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:19",
+          "segment_key": "q2:p4"
+        },
+        {
+          "price": 950000,
+          "unit_price": 950000.0,
+          "amount": 1,
+          "sold_at": "06.12 22:59",
+          "segment_key": "q0:p15"
+        },
+        {
+          "price": 199999,
+          "unit_price": 199999.0,
+          "amount": 1,
+          "sold_at": "06.12 22:59",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 4288888,
+          "unit_price": 4288888.0,
+          "amount": 1,
+          "sold_at": "06.12 22:57",
+          "segment_key": "q2:p15"
+        },
         {
           "price": 379998,
           "unit_price": 379998.0,
@@ -5888,216 +6082,6 @@
           "amount": 1,
           "sold_at": "06.12 21:05",
           "segment_key": "q3:p15"
-        },
-        {
-          "price": 355555,
-          "unit_price": 355555.0,
-          "amount": 1,
-          "sold_at": "06.12 20:59",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 320000,
-          "unit_price": 320000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:56",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 4399999,
-          "unit_price": 4399999.0,
-          "amount": 1,
-          "sold_at": "06.12 20:46",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 375000,
-          "unit_price": 375000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:45",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 12988888,
-          "unit_price": 12988888.0,
-          "amount": 1,
-          "sold_at": "06.12 20:42",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 350000,
-          "unit_price": 350000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:35",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 12699999,
-          "unit_price": 12699999.0,
-          "amount": 1,
-          "sold_at": "06.12 20:33",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 2400000,
-          "unit_price": 2400000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:32",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 215000,
-          "unit_price": 215000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:26",
-          "segment_key": "q0:p0"
-        },
-        {
-          "price": 218888,
-          "unit_price": 218888.0,
-          "amount": 1,
-          "sold_at": "06.12 20:19",
-          "segment_key": "q0:p0"
-        },
-        {
-          "price": 217999,
-          "unit_price": 217999.0,
-          "amount": 1,
-          "sold_at": "06.12 20:19",
-          "segment_key": "q0:p0"
-        },
-        {
-          "price": 2300000,
-          "unit_price": 2300000.0,
-          "amount": 1,
-          "sold_at": "06.12 20:01",
-          "segment_key": "q1:p15"
-        },
-        {
-          "price": 210000,
-          "unit_price": 210000.0,
-          "amount": 1,
-          "sold_at": "06.12 19:59",
-          "segment_key": "q0:p0"
-        },
-        {
-          "price": 2291111,
-          "unit_price": 2291111.0,
-          "amount": 1,
-          "sold_at": "06.12 19:52",
-          "segment_key": "q1:p15"
-        },
-        {
-          "price": 380000,
-          "unit_price": 380000.0,
-          "amount": 1,
-          "sold_at": "06.12 19:36",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 4700000,
-          "unit_price": 4700000.0,
-          "amount": 1,
-          "sold_at": "06.12 19:26",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 12500000,
-          "unit_price": 12500000.0,
-          "amount": 1,
-          "sold_at": "06.12 19:18",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 218888,
-          "unit_price": 218888.0,
-          "amount": 1,
-          "sold_at": "06.12 19:17",
-          "segment_key": "q0:p0"
-        },
-        {
-          "price": 2100000,
-          "unit_price": 2100000.0,
-          "amount": 1,
-          "sold_at": "06.12 19:15",
-          "segment_key": "q1:p15"
-        },
-        {
-          "price": 2250000,
-          "unit_price": 2250000.0,
-          "amount": 1,
-          "sold_at": "06.12 19:12",
-          "segment_key": "q1:p15"
-        },
-        {
-          "price": 190000,
-          "unit_price": 190000.0,
-          "amount": 1,
-          "sold_at": "06.12 19:11",
-          "segment_key": "q0:p0"
-        },
-        {
-          "price": 2299999,
-          "unit_price": 2299999.0,
-          "amount": 1,
-          "sold_at": "06.12 19:08",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 4700000,
-          "unit_price": 4700000.0,
-          "amount": 1,
-          "sold_at": "06.12 19:08",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 4698888,
-          "unit_price": 4698888.0,
-          "amount": 1,
-          "sold_at": "06.12 19:07",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 2200000,
-          "unit_price": 2200000.0,
-          "amount": 1,
-          "sold_at": "06.12 19:06",
-          "segment_key": "q1:p15"
-        },
-        {
-          "price": 4690000,
-          "unit_price": 4690000.0,
-          "amount": 1,
-          "sold_at": "06.12 19:03",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 2289989,
-          "unit_price": 2289989.0,
-          "amount": 1,
-          "sold_at": "06.12 19:00",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 4688880,
-          "unit_price": 4688880.0,
-          "amount": 1,
-          "sold_at": "06.12 18:59",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 2289989,
-          "unit_price": 2289989.0,
-          "amount": 1,
-          "sold_at": "06.12 18:57",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 4000000,
-          "unit_price": 4000000.0,
-          "amount": 1,
-          "sold_at": "06.12 18:55",
-          "segment_key": "q2:p15"
         }
       ]
     },
@@ -6107,33 +6091,33 @@
       "category": "artefact/electrophysical",
       "rank": "DEFAULT",
       "icon_path": "/icons/artefact/electrophysical/y5w3.png",
-      "total_active_lots": 96,
+      "total_active_lots": 101,
       "segments": {
         "q0:p0": {
           "label": "Обычный (+0)",
-          "median": 230000.0,
-          "p25": 209393.0,
-          "p75": 248748.0,
-          "iqr": 39354.0,
+          "median": 228879.0,
+          "p25": 210723.0,
+          "p75": 235418.0,
+          "iqr": 24695.0,
           "units_per_day": 22.0,
           "trend": "flat",
-          "volatility": 8.6,
+          "volatility": 4.4,
           "sample_size": 26,
           "min_buyout": 230000.0,
-          "buy_max_unit": 180840.0
+          "buy_max_unit": 181988.0
         },
         "q1:p0": {
           "label": "Необычный (+0)",
-          "median": 377311.0,
-          "p25": 340000.0,
+          "median": 352608.0,
+          "p25": 334767.0,
           "p75": 380000.0,
-          "iqr": 40000.0,
-          "units_per_day": 18.0,
+          "iqr": 45233.0,
+          "units_per_day": 22.0,
           "trend": "flat",
-          "volatility": 5.1,
-          "sample_size": 22,
-          "min_buyout": 330000.0,
-          "buy_max_unit": 293636.0
+          "volatility": 7.0,
+          "sample_size": 26,
+          "min_buyout": 350000.0,
+          "buy_max_unit": 289117.0
         },
         "q0:p6": {
           "label": "Обычный (+6)",
@@ -6255,28 +6239,28 @@
         "q1:p15": {
           "label": "Необычный (+15)",
           "median": 1100000.0,
-          "p25": 1053770.0,
+          "p25": 1050469.0,
           "p75": 1111111.0,
-          "iqr": 57341.0,
-          "units_per_day": 15.0,
+          "iqr": 60642.0,
+          "units_per_day": 14.0,
           "trend": "flat",
-          "volatility": 1.8,
-          "sample_size": 17,
-          "min_buyout": 1120000.0,
-          "buy_max_unit": 910074.0
+          "volatility": 1.0,
+          "sample_size": 16,
+          "min_buyout": 999999.0,
+          "buy_max_unit": 907223.0
         },
         "q2:p0": {
           "label": "Особый (+0)",
-          "median": 1200000.0,
-          "p25": 1165912.0,
+          "median": 1205009.0,
+          "p25": 1165983.0,
           "p75": 1250000.0,
-          "iqr": 84088.0,
-          "units_per_day": 20.0,
+          "iqr": 84017.0,
+          "units_per_day": 19.0,
           "trend": "flat",
           "volatility": 3.7,
-          "sample_size": 24,
-          "min_buyout": 1300000.0,
-          "buy_max_unit": 1006924.0
+          "sample_size": 23,
+          "min_buyout": 1258999.0,
+          "buy_max_unit": 1006985.0
         },
         "q2:p4": {
           "label": "Особый (+4)",
@@ -6290,19 +6274,6 @@
           "sample_size": 0,
           "min_buyout": 1499999.0,
           "buy_max_unit": 0
-        },
-        "q2:p5": {
-          "label": "Особый (+5)",
-          "median": 0,
-          "p25": 0,
-          "p75": 0,
-          "iqr": 0,
-          "units_per_day": 0,
-          "trend": "flat",
-          "volatility": 0,
-          "sample_size": 1,
-          "min_buyout": 1580000.0,
-          "buy_max_unit": 0
         }
       },
       "active_lots": [
@@ -6311,6 +6282,22 @@
           "unit_buyout": 230000.0,
           "amount": 1,
           "start_price": 0,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 230001,
+          "unit_buyout": 230001.0,
+          "amount": 1,
+          "start_price": 230000,
+          "segment_key": "q0:p0",
+          "segment_label": "Обычный (+0)"
+        },
+        {
+          "buyout_price": 230001,
+          "unit_buyout": 230001.0,
+          "amount": 1,
+          "start_price": 230000,
           "segment_key": "q0:p0",
           "segment_label": "Обычный (+0)"
         },
@@ -6363,20 +6350,12 @@
           "segment_label": "Обычный (+0)"
         },
         {
-          "buyout_price": 235500,
-          "unit_buyout": 235500.0,
+          "buyout_price": 244444,
+          "unit_buyout": 244444.0,
           "amount": 1,
           "start_price": 0,
           "segment_key": "q0:p0",
           "segment_label": "Обычный (+0)"
-        },
-        {
-          "buyout_price": 330000,
-          "unit_buyout": 330000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q1:p0",
-          "segment_label": "Необычный (+0)"
         },
         {
           "buyout_price": 350000,
@@ -6537,17 +6516,93 @@
           "start_price": 800000,
           "segment_key": "q1:p12",
           "segment_label": "Необычный (+12)"
-        },
-        {
-          "buyout_price": 1120000,
-          "unit_buyout": 1120000.0,
-          "amount": 1,
-          "start_price": 0,
-          "segment_key": "q1:p15",
-          "segment_label": "Необычный (+15)"
         }
       ],
       "recent_sales": [
+        {
+          "price": 9450000,
+          "unit_price": 9450000.0,
+          "amount": 1,
+          "sold_at": "07.12 04:00",
+          "segment_key": "q3:p0"
+        },
+        {
+          "price": 330000,
+          "unit_price": 330000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:52",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 225000,
+          "unit_price": 225000.0,
+          "amount": 1,
+          "sold_at": "07.12 03:51",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 329999,
+          "unit_price": 329999.0,
+          "amount": 1,
+          "sold_at": "07.12 03:50",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 327000,
+          "unit_price": 327000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:17",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 300000,
+          "unit_price": 300000.0,
+          "amount": 1,
+          "sold_at": "07.12 02:17",
+          "segment_key": "q1:p0"
+        },
+        {
+          "price": 235500,
+          "unit_price": 235500.0,
+          "amount": 1,
+          "sold_at": "07.12 00:52",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 1100000,
+          "unit_price": 1100000.0,
+          "amount": 1,
+          "sold_at": "07.12 00:42",
+          "segment_key": "q1:p15"
+        },
+        {
+          "price": 11449999,
+          "unit_price": 11449999.0,
+          "amount": 1,
+          "sold_at": "07.12 00:13",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 230000,
+          "unit_price": 230000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:53",
+          "segment_key": "q0:p0"
+        },
+        {
+          "price": 11400000,
+          "unit_price": 11400000.0,
+          "amount": 1,
+          "sold_at": "06.12 23:12",
+          "segment_key": "q3:p15"
+        },
+        {
+          "price": 2299989,
+          "unit_price": 2299989.0,
+          "amount": 1,
+          "sold_at": "06.12 22:57",
+          "segment_key": "q2:p10"
+        },
         {
           "price": 330000,
           "unit_price": 330000.0,
@@ -6812,90 +6867,6 @@
           "unit_price": 11400000.0,
           "amount": 1,
           "sold_at": "06.12 20:11",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 879999,
-          "unit_price": 879999.0,
-          "amount": 1,
-          "sold_at": "06.12 19:54",
-          "segment_key": "q2:p0"
-        },
-        {
-          "price": 2949999,
-          "unit_price": 2949999.0,
-          "amount": 1,
-          "sold_at": "06.12 19:52",
-          "segment_key": "q2:p15"
-        },
-        {
-          "price": 398000,
-          "unit_price": 398000.0,
-          "amount": 1,
-          "sold_at": "06.12 19:49",
-          "segment_key": "q0:p7"
-        },
-        {
-          "price": 11389999,
-          "unit_price": 11389999.0,
-          "amount": 1,
-          "sold_at": "06.12 19:46",
-          "segment_key": "q3:p15"
-        },
-        {
-          "price": 390000,
-          "unit_price": 390000.0,
-          "amount": 1,
-          "sold_at": "06.12 19:46",
-          "segment_key": "q0:p7"
-        },
-        {
-          "price": 399999,
-          "unit_price": 399999.0,
-          "amount": 1,
-          "sold_at": "06.12 19:42",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 290000,
-          "unit_price": 290000.0,
-          "amount": 1,
-          "sold_at": "06.12 19:19",
-          "segment_key": "q0:p4"
-        },
-        {
-          "price": 2099999,
-          "unit_price": 2099999.0,
-          "amount": 1,
-          "sold_at": "06.12 19:16",
-          "segment_key": "q2:p10"
-        },
-        {
-          "price": 1111111,
-          "unit_price": 1111111.0,
-          "amount": 1,
-          "sold_at": "06.12 19:13",
-          "segment_key": "q1:p15"
-        },
-        {
-          "price": 234999,
-          "unit_price": 234999.0,
-          "amount": 1,
-          "sold_at": "06.12 19:10",
-          "segment_key": "q0:p0"
-        },
-        {
-          "price": 399009,
-          "unit_price": 399009.0,
-          "amount": 1,
-          "sold_at": "06.12 19:10",
-          "segment_key": "q1:p0"
-        },
-        {
-          "price": 11389999,
-          "unit_price": 11389999.0,
-          "amount": 1,
-          "sold_at": "06.12 19:09",
           "segment_key": "q3:p15"
         }
       ]
